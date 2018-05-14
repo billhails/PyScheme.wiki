@@ -19,7 +19,7 @@ Comments start with `//` and end at the end of the line:
 ```
 2 + 2;
 ```
-Unsurprisingly, the result is `4`. Because PyScheme is reading, evaluation and printing expressions
+Unsurprisingly, the result is `4`. Because PyScheme is reading, evaluating and printing expressions
 individually in a loop, it needs a semicolon in this top level expression to signify the end of an
 expression. For example:
 ```
