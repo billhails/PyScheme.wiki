@@ -152,3 +152,49 @@ fn factorial (n) {
 }
 ```
 is completely equivalent.
+
+### Closure
+Functions are closures that capture their lexical environment and are first class. They can be
+passed around like any other variable. For example:
+```
+fn adder(x) {
+   fn (y) { x + y }
+}
+
+define add2 = adder(2);
+
+add2(3);
+```
+is `5`.
+
+### Currying
+Functions can be curried, For example:
+```
+fn map(f, l) {
+    if (l == []) {
+        []
+    } else {
+        f(head(l)) @ map(f, tail(l))
+    }
+}
+
+fn mul(x, y) {
+    x * y
+}
+
+map(mul(2), [1, 2, 3, 4]);
+```
+is `[1, 4, 6, 8]`. Note that `mul` is defined with two arguments but called with only one, resulting
+an a closure that accepts the second argument and performs the computation.
+
+### Over-complete function application
+A function that takes an argument and returns a function that takes another argument can be called in
+one step. This is somewhat the opposite of Currying:
+```
+fn adder(x) {
+    fn (y) { x + y }
+}
+
+adder(2, 3);
+```
+is `5`.
