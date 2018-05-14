@@ -1,0 +1,133 @@
+# Introduction
+
+PyScheme is a prototype interpreter for a small lambda language with some unusual features.
+Wherever possible an attempt has been made to mimic the standard C family syntax, with blocks
+of code delimited by curly braces. The standard syntax should make the language immediately
+accessible.
+
+# Examples
+
+Here are some example programs, with descriptions.
+
+## Comments
+Comments start with `//` and end at the end of the line.
+
+## Arithmetic
+```
+2 + 2;
+```
+Unsurprisingly, the result is `4`. Because PyScheme is reading, evaluation and printing expressions
+individually in a loop, it needs a semicolon in this top level expression to signify the end of an
+expression. For example:
+```
+2 + 2
++ 2;
+```
+is `6`.
+
+Standard operators are (or will be)
+* `+` addition
+* `-` subtraction and unary negation
+* `*` multiplication
+* `/` division
+* `%` modulus
+* `**` exponentiation
+
+## Boolean Operations
+```
+true and false;
+```
+is `false`. You receive similarly sensible results for `or` `not` and `xor`, and comparison operators return boolean values:
+```
+10 < 12 and 12 < 14;
+```
+is `true`.
+
+One surprise, booleans can have a third value: `unknown`. Truth tables for the boolean operators involving
+`unknown` are as follows:
+
+| `and` |  |  |
+|-------|--|--|
+| `unknown` | `unknown` | `unknown` |
+| `unknown` | `true` | `unknown` |
+| `unknown` | `false` | `false` |
+
+| `or`  |  |  |
+|-------|--|--|
+| `unknown` | `unknown` | `unknown` |
+| `unknown` | `true` | `true` |
+| `unknown` | `false` | `unknown` |
+
+| `xor` |  |  |
+|-------|--|--|
+| `unknown` | `unknown` | `unknown` |
+| `unknown` | `true` | `unknown` |
+| `unknown` | `false` | `unknown` |
+
+| `not` |  |
+|-------|--|
+| `unknown` | `unknown` |
+
+`unknown` cannot result from any boolean operation on known truth values and (so far) no comparison operators
+result in `unknown`, so unless you explicitly introduce the value you do not need to know about it.
+
+## Lists
+
+Lists are immutable. All the list operators make and return copies if necessary.
+
+A list is written between `[` and `]` with commas as separators. For example:
+```
+[5 + 5, 12];
+```
+is `[10, 12]`. There are a few list operators, namely:
+
+* `@` (cons) create a new list by prepending its lhs to its rhs (which must be a list):
+```
+12 @ [13, 14];
+```
+is `[12, 13, 14]`
+* `@@` (append) creates a new list by making a copy of the lhs with the rhs appended:
+```
+[12, 13] @@ [14, 15];
+```
+is `[12, 13, 14, 15]`.
+* `length` returns the length of a list:
+```
+length([10, 11]);
+```
+is `2`.
+* `head` returns the first element of the list:
+```
+head([1, 2, 3]);
+```
+is `1`.
+* `tail` returns all but the first element of the list:
+```
+tail([1, 2, 3]);
+```
+is `[2, 3]`.
+
+## Conditionals
+The conditional is `if`:
+```
+if (12 < 14) {
+    20
+} else {
+    25
+}
+```
+is `20`. Note that the last expression in a code block does not take a terminating semicolon, nor does the
+`if` construct.
+
+## Definition
+Variables can be created with `define`, but it is illegal to redefine a variable in the same scope:
+```
+define x = 12; // ok
+define x = 14; // error
+```
+The language does not permit variable assignment.
+
+## Functions
+Anonymous functions can be created with the `fn` keyword:
+```
+define factorial = fn(n) 
