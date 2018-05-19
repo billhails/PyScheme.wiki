@@ -200,4 +200,60 @@ adder(2, 3);
 is `5`.
 
 
-### WIP - Much more to follow
+## First Class Environments
+
+Another unusual feature that I'm playing with, the keyword `env` introduces and returns an environment as a
+value. For example:
+```
+define a = env {
+    define square(x) {
+        x * x
+    }
+    define b = env {
+        define cube(x) {
+            x * x * x
+        }
+    }
+}
+```
+The '`.`' operator takes an environment and an expression to evaluate in that environment. It binds more
+tightly than function calling, so given the above:
+```
+a.square(5); // 25
+a.b.cube(2); // 8
+```
+Like `fn`, `env` can take an optional name as argument, so:
+```
+env a {
+    define x = 4
+}
+```
+defines `a` as the environment.
+
+## Chronological Backtracking
+
+The language supports chronological backtracking with two keywords: `then` and `back`. `then` behaves
+syntactically as a binary operator. It evaluates and returns its lhs, but if backtracked to, it evaluates and
+returns its rhs. The keyword `back` causes immediate backtracking. Here's an example from the tests:
+```
+fn require(x) {
+    x or back
+}
+                
+fn one_of(list) {
+    require(length(list) > 0);
+    head(list) then one_of(tail(list));
+}
+                
+{
+    define x = one_of([1, 2, 3, 4, 5]);
+    require(x == 4);
+    x;
+}
+```
+Returns 4. The function `require` is here defined to backtrack if its argument is false. The function
+`one_of` is defined to first return the head of its argument list, then if backtracked to it recurses on
+the tail of the list.
+
+The unnamed body then defines `x` to be `one_of` the numbers 1, 2, 3, 4 and five, then `require`s that
+x be 4 (which repeatedly backtracks into `one_of` until `one_of` returns 4) then produces `x` which is now 4.
