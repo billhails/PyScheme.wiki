@@ -296,3 +296,36 @@ fn (e:env_a) {
 produces `23`. Note that the variable `e` was hinted as an `env_a`, but the function was passed `env_b`. It
 still works because `env_a` declares the same values, with the same types, as `env_b` So `env_a` is acting as a
 "prototype".
+
+# To Do
+
+More of a wish-list than a plan, but I'd like to implement the rest of F-natural, specifically:
+
+## Pattern Matching Formal Function Arguments
+
+Very much in the style of ML, you could write `factorial` as
+```
+fn factorial {
+    (0) { 1 }
+    (n) { n * factorial(n - 1) }
+}
+```
+and map as
+```
+fn map {
+    (f, []) { [] }
+    (f, h @ t) { f(h) @ map(f, t) }
+}
+```
+
+## A Type Language
+
+For declaring new composite types. For example if we didn't have lists built in:
+```
+typedef list(t) { pair(t, list(t)) | null }
+
+fn map {
+    (f, null) { null }
+    (f, pair(h, t)) { pair(f(h), map(f, t)) }
+}
+```
