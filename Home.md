@@ -323,7 +323,10 @@ fn map {
 For declaring new composite types. For example if we didn't have lists built in:
 ```
 typedef list(t) { pair(t, list(t)) | null }
-
+```
+Creates a new type `list(t)` (list of t) and two constructors `pair` and `null` that construct
+values of that type. This plays well with the pattern matching above:
+```
 fn map {
     (f, null) { null }
     (f, pair(h, t)) { pair(f(h), map(f, t)) }
