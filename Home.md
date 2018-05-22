@@ -329,3 +329,12 @@ fn map {
     (f, pair(h, t)) { pair(f(h), map(f, t)) }
 }
 ```
+
+## Lazy Lists
+
+At least making `@` (cons) lazy would allow streams programming with infinite lists i.e.
+```
+fn integersFrom(n) {
+    n @ integersFrom(n + 1)
+}
+```
