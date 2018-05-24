@@ -371,6 +371,10 @@ fn map {
 }
 ```
 
+The `typedef` part of this is in fact already done, but without the argument pattern
+matching of functions it's of limited utility so I'm leaving it in the to-do section
+for now.
+
 ## Lazy Lists
 
 At least making `@` (cons) lazy would allow streams programming with infinite lists i.e.
