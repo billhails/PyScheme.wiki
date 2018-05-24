@@ -74,6 +74,19 @@ One surprise, booleans can have a third value: `unknown`. Truth tables for the b
 `unknown` cannot result from any boolean operation on known truth values and (so far) no comparison operators
 result in `unknown`, so unless you explicitly introduce the value you do not need to know about it.
 
+Equality of booleans in a three-valued logic system could be tricky, specifically if `unknown` means "either
+`true` or `false`" then `any_boolean == unknown` should be `unknown`, but given we need a way to test
+for `unknown`, I've chosen the simpler option:
+
+| `eq` |  |  |
+|------|--|--|
+| `unknown` | `unknown` | `true` |
+| `unknown` | `true` | `false` |
+| `unknown` | `false` | `false` |
+
+This makes possible things like `result == unknown and back` (see later for `then` and `back`)
+which might be useful in decidability algorithms.
+
 ## Lists
 
 Lists are immutable. All the list operators make and return copies if necessary.
