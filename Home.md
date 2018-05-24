@@ -317,6 +317,22 @@ fn map {
     (f, h @ t) { f(h) @ map(f, t) }
 }
 ```
+Note that the `fn` takes a name but the arguments are in separate clauses within the function body,
+like a case statement. in fact given the above it would be trivial to add syntactic sugar that rewrites:
+```
+switch (lst) {
+    case ([]) { [] }
+    case (h @ t) { h @ t }
+}
+```
+to
+```
+fn {
+    ([]) { [] }
+    (h @ t) { h @ t }
+} (lst);
+```
+
 
 ## A Type Language
 
