@@ -261,7 +261,8 @@ x be 4 (which repeatedly backtracks into `one_of` until `one_of` returns 4) then
 ## Strong, Implicit Type Checking
 
 First off, a big shout out to Rob Smallshire who wrote an implementation of
-[The Hindley-Milner Type System in Python](https://github.com/rob-smallshire/hindley-milner-python).
+[The Hindley-Milner Type System in Python](https://github.com/rob-smallshire/hindley-milner-python) which
+I've wired in to this little language.
 
 Programs are checked automatically in almost all cases, using a slightly extended version of [Algorithm W](https://en.wikipedia.org/wiki/Hindley%E2%80%93Milner_type_system). That means that
 ```
