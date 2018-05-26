@@ -5,10 +5,6 @@ Wherever possible an attempt has been made to mimic the standard C family syntax
 of code delimited by curly braces. The standard syntax should make the language immediately
 accessible.
 
-# Examples
-
-Here are some example programs, with descriptions.
-
 * [Comments](Comments)
 * [Arithmetic](Arithmetic)
 * [Boolean Operations](Boolean-Operations)
