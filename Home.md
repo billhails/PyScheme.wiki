@@ -17,27 +17,7 @@ Here are some example programs, with descriptions.
 * [Definition](Definition)
 * [Functions](Functions)
   * [Closure](Closure)
-
-
-### Currying
-Functions can be curried, For example:
-```
-fn map(f, l) {
-    if (l == []) {
-        []
-    } else {
-        f(head(l)) @ map(f, tail(l))
-    }
-}
-
-fn mul(x, y) {
-    x * y
-}
-
-map(mul(2), [1, 2, 3, 4]);
-```
-is `[1, 4, 6, 8]`. Note that `mul` is defined with two arguments but called with only one, resulting
-an a closure that accepts the second argument and performs the computation.
+  * [Currying](Currying)
 
 ### Over-complete function application
 A function that takes an argument and returns a function that takes another argument can be called in
