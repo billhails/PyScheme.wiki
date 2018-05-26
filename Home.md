@@ -16,7 +16,7 @@ Here are some example programs, with descriptions.
 * [Conditionals](Conditionals)
 * [Definition](Definition)
 * [Functions](Functions)
-* * [Closure](Closure)
+  * [Closure](Closure)
 
 ### Closure
 Functions are closures that capture their lexical environment and are first class. They can be
