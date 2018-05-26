@@ -11,7 +11,7 @@ Here are some example programs, with descriptions.
 
 * [Comments](Comments)
 * [Arithmetic](Arithmetic)
-* [Boolean Operations](Boolean Operations)
+* [Boolean Operations](Boolean-Operations)
 
 
 ## Lists
