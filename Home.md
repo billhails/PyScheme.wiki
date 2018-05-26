@@ -9,11 +9,7 @@ accessible.
 
 Here are some example programs, with descriptions.
 
-## Comments
-Comments start with `//` and end at the end of the line:
-```
-// this is a comment
-```
+[Comments](Comments)
 
 ## Arithmetic
 ```
