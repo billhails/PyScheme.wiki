@@ -13,7 +13,7 @@ Here are some example programs, with descriptions.
 * [Arithmetic](Arithmetic)
 * [Boolean Operations](Boolean-Operations)
 * [Lists](Lists)
-* [Conditionals]
+* [Conditionals](Conditionals)
 
 ## Conditionals
 The conditional is `if`:
