@@ -15,18 +15,6 @@ Here are some example programs, with descriptions.
 * [Lists](Lists)
 * [Conditionals](Conditionals)
 
-## Conditionals
-The conditional is `if`:
-```
-if (12 < 14) {
-    20
-} else {
-    25
-}
-```
-is `20`. Note that the last expression in a code block does not take a terminating semicolon, nor does the
-`if` construct.
-
 ## Definition
 Variables can be created with `define`, but it is illegal to redefine a variable in the same scope:
 ```
