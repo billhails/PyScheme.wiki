@@ -15,29 +15,7 @@ Here are some example programs, with descriptions.
 * [Lists](Lists)
 * [Conditionals](Conditionals)
 * [Definition](Definition)
-
-## Functions
-Anonymous functions can be created with the `fn` keyword:
-```
-define factorial = fn(n) {
-    if (n == 0) {
-        1
-    } else {
-        n * factorial(n - 1)
-    }
-}
-```
-The `fn` keyword can take a function name, so:
-```
-fn factorial (n) {
-    if (n == 0) {
-        1
-    } else {
-        n * factorial(n - 1)
-    }
-}
-```
-is completely equivalent.
+* [Functions](Functions)
 
 ### Closure
 Functions are closures that capture their lexical environment and are first class. They can be
