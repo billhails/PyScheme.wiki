@@ -7,7 +7,7 @@ accessible.
 
 * [Comments](Comments)
 * [Arithmetic](Arithmetic)
-* [Strings](Strings)
+* [Strings and Chars](Strings-and-Chars)
 * [Boolean Operations](Boolean-Operations)
 * [Lists](Lists)
 * [Conditionals](Conditionals)
