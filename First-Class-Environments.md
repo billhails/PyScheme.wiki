@@ -15,7 +15,8 @@ define a = env {
 The '`.`' operator takes an environment and an expression to evaluate in that environment. It binds more
 tightly than function calling, so given the above:
 ```
-a.square(5); // 25
+define five = 5;
+a.square(five); // 25
 a.b.cube(2); // 8
 ```
 Like `fn`, `env` can take an optional name as argument, so:
