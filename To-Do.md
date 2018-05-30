@@ -2,7 +2,8 @@ More of a wish-list than a plan, but I'd like to implement the rest of F-natural
 
 # Pattern Matching Formal Function Arguments
 
-This is currently a WIP on the `pattern-language` branch.
+This is currently a WIP on the
+[pattern-language](https://github.com/billhails/PyScheme/tree/pattern-language) branch.
 
 Very much in the style of ML, you could write `factorial` as
 ```
