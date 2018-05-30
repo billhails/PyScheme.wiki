@@ -56,10 +56,10 @@ over this list with a function like:
 ```
 fn len_or_val {
     (type_a(v)) { v + 0 }
-    (type_b(v)) { length(v) }
+    (type_b(v)) { strlen(v) }
 }
 ```
-Which is of type `either(int, string) -> int` (assuming we had `length` working on strings.)
+Which is of type `either(int, string) -> int` (assuming we had `strlen`.)
 
 # Lazy Lists
 
