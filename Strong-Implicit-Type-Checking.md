@@ -9,7 +9,10 @@ fn add(x, y) {
 }
 add(10, true)
 ```
-will fail with a type error `bool != int`. Also lists are constrained to be of a specific type, and
+will fail with a type error `bool != int`. Note especially that this error is detected and reported by a static
+analysis phase *before* the code is executed.
+
+Also lists are constrained to be of a specific type, and
 ```
 [10, true]
 ```
