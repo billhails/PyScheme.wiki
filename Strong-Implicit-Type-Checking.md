@@ -35,3 +35,5 @@ fn (e:env_a) {
 produces `23`. Note that the variable `e` was hinted as an `env_a`, but the function was passed `env_b`. It
 still works because `env_a` declares the same values, with the same types, as `env_b` So `env_a` is acting as a
 "prototype".
+
+Next: [Odd Corners](Odd-Corners)
