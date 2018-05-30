@@ -23,7 +23,7 @@ fn x() {
 
 1 + x;
 ```
-Which looks like it should fall over at run-time, and similarly `12();` passes type checking but looks like
+Which will cause a run-time error, not acceptable. Similarly `12();` passes type checking but causes
 a run-time error.
 
 I've taken the decision to make the language behaviour conform with the type-checker's expectations rather
