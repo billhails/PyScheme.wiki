@@ -19,7 +19,7 @@ is `[12, 13, 14]`, but
 ```
 true @ [13, 14]
 ```
-is a type error: `bool != int`.
+is a type error: `bool != int`. See [To Do](To-Do) for ways to create lists of mixed type.
 
 #### `@@` (append)
 Creates a new list by making a copy of the lhs with the rhs appended:
