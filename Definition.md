@@ -13,4 +13,4 @@ y; // 12
 ```
 The language does not permit variable assignment.
 
-Next: [First Class Environments](First-Class-Environments)
+Next: [Functions](Functions)
