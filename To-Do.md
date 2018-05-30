@@ -16,6 +16,8 @@ fn map {
     (f, h @ t) { f(h) @ map(f, t) }
 }
 ```
+(see [Lists](Lists) for details of `[]` and `@`)
+
 Note that the `fn` takes a name but the arguments are in separate clauses within the function body,
 like a case statement. in fact given the above it would be trivial to add syntactic sugar that rewrites:
 ```
