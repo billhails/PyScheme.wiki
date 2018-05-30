@@ -5,6 +5,7 @@ A list is written between `[` and `]` with commas as separators. For example:
 [5 + 5, 12];
 ```
 is `[10, 12]`.
+
 The empty list is written `[]` and pronounced "null".
 
 There are a few list operators, namely:
