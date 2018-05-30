@@ -4,7 +4,10 @@ A list is written between `[` and `]` with commas as separators. For example:
 ```
 [5 + 5, 12];
 ```
-is `[10, 12]`. There are a few list operators, namely:
+is `[10, 12]`.
+The empty list is written `[]` and pronounced "null".
+
+There are a few list operators, namely:
 
 * `@` (cons) create a new list by prepending its lhs to its rhs (which must be a list):
 ```
