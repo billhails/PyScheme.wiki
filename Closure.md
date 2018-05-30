@@ -10,3 +10,5 @@ define add2 = adder(2);
 add2(3);
 ```
 is `5`.
+
+Next: [Currying](Currying)
