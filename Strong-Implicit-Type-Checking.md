@@ -18,7 +18,8 @@ Also lists are constrained to be of a specific type, and
 ```
 will fail with the same error.
 
-The type checking is done in a separate phase after parsing but before execution, so there can be no
+As mentioned, the type checking is done in a separate phase after parsing but before execution, so
+there can be no
 run-time type errors. There is no need for or even ability to type-hint the code, except in the case
 of environments. In this case the environment must be declared by name, and the name of the environment
 must be used to type-hint any function that takes an environment as argument. For example
