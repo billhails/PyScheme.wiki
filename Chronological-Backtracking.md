@@ -24,6 +24,9 @@ the tail of the list.
 The unnamed body then defines `x` to be `one_of` the numbers 1, 2, 3, 4 or 5, then `require`s that
 x be 4 (which repeatedly backtracks into `one_of` until `one_of` returns 4) then produces `x` which is now 4.
 
+One other detail, in order to truly implement backtracking, if a `define` is backtracked through, the
+definition is undone.
+
 > Under the hood this is an implementation of the construct `amb` from the classic
 > [SICP (Ch 4, S 3)](https://mitpress.mit.edu/sites/default/files/sicp/full-text/book/book-Z-H-28.html#%_sec_4.3)
 
