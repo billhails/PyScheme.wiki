@@ -15,7 +15,11 @@ Creates a new list by prepending its lhs to its rhs (which must be a list of the
 ```
 12 @ [13, 14];
 ```
-is `[12, 13, 14]`
+is `[12, 13, 14]`, but
+```
+true @ [13, 14]
+```
+is a type error: `bool != int`.
 
 #### `@@` (append)
 Creates a new list by making a copy of the lhs with the rhs appended:
