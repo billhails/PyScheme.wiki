@@ -48,3 +48,4 @@ for `unknown`, I've chosen the simpler option:
 This makes possible things like `result == unknown and back` (see later for `then` and `back`)
 which might be useful in decidability algorithms.
 
+Next: [Lists](Lists)
