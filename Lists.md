@@ -31,3 +31,5 @@ is `1`.
 tail([1, 2, 3]);
 ```
 is `[2, 3]`.
+
+Next: [Conditionals](Conditionals)
