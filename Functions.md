@@ -18,6 +18,6 @@ fn factorial (n) {
     }
 }
 ```
-is completely equivalent.
+is completely equivalent and in fact is re-written to the above `define` form before evaluation.
 
 Next: [Closure](Closure)
