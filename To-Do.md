@@ -20,8 +20,7 @@ fn map {
 ```
 (see [Lists](Lists) for details of `[]` and `@`)
 
-Note that the `fn` takes a name but the arguments are in separate clauses within the function body,
-like a case statement.
+Note that the function is defined with a name, name but the arguments are in separate clauses within the function body like a case statement.
 
 # A Type Language
 
