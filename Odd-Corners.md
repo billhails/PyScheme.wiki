@@ -31,3 +31,5 @@ than trying to modify the type checker itself. so if a function is defined with 
 is immediately evaluated and the result is assigned; and if an arbitrary expression is applied to a list
 of zero arguments, the result is just the expression. All of the above problems go away, at the expense
 of the language allowing a couple of apparently odd constructs.
+
+Next: [To Do](To-Do)
