@@ -24,3 +24,4 @@ the tail of the list.
 The unnamed body then defines `x` to be `one_of` the numbers 1, 2, 3, 4 or 5, then `require`s that
 x be 4 (which repeatedly backtracks into `one_of` until `one_of` returns 4) then produces `x` which is now 4.
 
+Next: [Strong Implicit Type Checking](Strong-Implicit-Type-Checking)
