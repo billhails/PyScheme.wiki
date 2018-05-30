@@ -29,7 +29,7 @@ Returns the length of a list:
 ```
 length([10, 11]);
 ```
-is `2`. Because lists are immutable they store theor own length and `length` operates in O(1) time.
+is `2`. Because lists are immutable they store their own length and `length` operates in O(1) time.
 
 #### `head`
 Returns the first element of the list:
