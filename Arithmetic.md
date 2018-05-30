@@ -17,3 +17,5 @@ Standard operators are (or will be)
 * `/` division
 * `%` modulus
 * `**` exponentiation
+
+Next: [Strings and Chars](Strings-and-Chars)
