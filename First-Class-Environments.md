@@ -27,4 +27,6 @@ env a {
 ```
 defines `a` as the environment.
 
+Up: [Home](Home)
+
 Next: [Chronological Backtracking](Chronological-Backtracking)
