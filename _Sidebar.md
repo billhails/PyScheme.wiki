@@ -1,5 +1,6 @@
 #### F♮ - Putting the `fun` back in to Functional Programming.
 
+* [Home](Home)
 * [Comments](Comments)
 * [Arithmetic](Arithmetic)
 * [Strings and Chars](Strings-and-Chars)
