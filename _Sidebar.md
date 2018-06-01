@@ -1,1 +1,21 @@
-Putting the `fun` back in to Functional Programming.
+# F♮ Putting the `fun` back in to Functional Programming.
+
+* [Comments](Comments)
+* [Arithmetic](Arithmetic)
+* [Strings and Chars](Strings-and-Chars)
+* [Boolean Operations](Boolean-Operations)
+* [Lists](Lists)
+* [Conditionals](Conditionals)
+* [Definition](Definition)
+* [Functions](Functions)
+  * [Closure](Closure)
+  * [Currying](Currying)
+  * [Over-complete Function Application](Application)
+  * [Composite Functions](Composite-Functions)
+* [Typedef](Typedef)
+* [First Class Environments](First-Class-Environments)
+* [Then and Back](Then-and-Back)
+* [Here](Here)
+* [Strong, Implicit Type Checking](Strong-Implicit-Type-Checking)
+* [Odd Corners](Odd-Corners)
+* [To Do](To-Do)
