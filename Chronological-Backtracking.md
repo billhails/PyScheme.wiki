@@ -17,7 +17,7 @@ fn one_of(list) {
     x;
 }
 ```
-Returns 4. The function `require` is here defined to backtrack if its argument is false. The function
+Returns `4`. The function `require` is here defined to backtrack if its argument is false. The function
 `one_of` is defined to first return the head of its argument list, then if backtracked to it recurses on
 the tail of the list.
 
