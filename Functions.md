@@ -20,6 +20,12 @@ fn factorial (n) {
 ```
 is completely equivalent and in fact is re-written to the above `define` form before evaluation.
 
+Sub-Topics:
+* [Closure](Closure)
+* [Currying](Currying)
+* [Over-complete function application](Application)
+* [Composite Functions](Composite-Functions)
+
 Up: [Home](Home)
 
 Next: [Closure](Closure)
