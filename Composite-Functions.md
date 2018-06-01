@@ -1,0 +1,1 @@
+You can of course define factorial like this:
