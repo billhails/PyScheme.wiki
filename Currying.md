@@ -17,4 +17,6 @@ map(mul(2), [1, 2, 3, 4]);
 is `[1, 4, 6, 8]`. Note that `mul` is defined with two arguments but called with only one, resulting
 an a closure that accepts the second argument and performs the computation.
 
+Up: [Functions](Functions)
+
 Next: [Over-complete Function Application](Application)
