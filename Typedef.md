@@ -3,7 +3,7 @@ You can declare new composite types. For example if we didn't have lists built i
 typedef lst(t) { pair(t, lst(t)) | null }
 ```
 Creates a new type `lst(t)` (list of t) and two constructors `pair` and `null` that construct
-values of that type. This plays well with the pattern matching above:
+values of that type. This plays well with the pattern matching discussed previously:
 ```
 fn map {
     (f, null) { null }
