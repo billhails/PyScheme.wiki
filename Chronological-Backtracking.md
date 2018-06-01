@@ -30,4 +30,6 @@ definition is undone.
 > Under the hood this is an implementation of the construct `amb` from the classic
 > [SICP (Ch 4, S 3)](https://mitpress.mit.edu/sites/default/files/sicp/full-text/book/book-Z-H-28.html#%_sec_4.3)
 
+Up: [Home](Home)
+
 Next: [Strong Implicit Type Checking](Strong-Implicit-Type-Checking)
