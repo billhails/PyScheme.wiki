@@ -15,7 +15,7 @@ accessible.
 * [Functions](Functions)
   * [Closure](Closure)
   * [Currying](Currying)
-  * [Over-complete function application](Application)
+  * [Over-complete Function Application](Application)
   * [Composite Functions](Composite-Functions)
 * [Typedef](Typedef)
 * [First Class Environments](First-Class-Environments)
