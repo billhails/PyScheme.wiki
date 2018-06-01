@@ -11,7 +11,7 @@ fn map {
 }
 ```
 Note the type of map is polymorphic: `(a -> b) -> lst(a) -> lst(b)` i.e. "a function that takes (a function
-that takes a type a and returns a type b) and returns (a function that takes a list of type a and returns a list of type b)".
+that takes a type a and returns a type b) and returns (a function that takes a list of type a and returns a list of type b)" (see [Type Notation](Type-Notation) for a discussion of `->`).
 
 Here's another example, using typedef to create an enumeration:
 ```
