@@ -10,7 +10,7 @@ expression. For example:
 ```
 is `6`.
 
-Standard operators are (or will be)
+Standard operators are
 * `+` addition
 * `-` subtraction and unary negation
 * `*` multiplication
