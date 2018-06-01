@@ -19,7 +19,7 @@ accessible.
   * [Composite Functions](Composite-Functions)
 * [Typedef](Typedef)
 * [First Class Environments](First-Class-Environments)
-* [Chronological Backtracking](Chronological-Backtracking)
+* [Then and Back](Then-and-Back)
 * [Strong, Implicit Type Checking](Strong-Implicit-Type-Checking)
 * [Odd Corners](Odd-Corners)
 * [To Do](To-Do)
