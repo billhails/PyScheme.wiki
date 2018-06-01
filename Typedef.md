@@ -62,3 +62,5 @@ fn len_or_val {
 }
 ```
 Which is of type `either(int, string) -> int`, assuming we had `strlen`.
+
+Next: [First Class Environments](First-Class-Environments)
