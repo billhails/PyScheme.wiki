@@ -22,6 +22,10 @@ fn map {
     and the equivalent components of the actual argument are bound to the variables in the body of
     the function.
 
+> Under the hood, the pattern matching uses `then` between the alternative function definitions,
+and `back` if a pattern match fails (see [Then and Back](Then and Back)) opening the possibility
+of a limited type of logic programming.
+
 Up: [Functions](Functions)
 
 Next: [Typedef](Typedef)
