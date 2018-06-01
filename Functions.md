@@ -1,6 +1,6 @@
 Anonymous functions can be created with the `fn` keyword:
 ```
-define factorial = fn(n) {
+define factorial = fn (n) {
     if (n == 0) {
         1
     } else {
@@ -10,7 +10,7 @@ define factorial = fn(n) {
 ```
 The `fn` keyword can take a function name, so:
 ```
-fn factorial (n) {
+fn factorial(n) {
     if (n == 0) {
         1
     } else {
