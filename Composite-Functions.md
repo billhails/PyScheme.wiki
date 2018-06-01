@@ -22,4 +22,6 @@ fn map {
     and the equivalent components of the actual argument are bound to the variables in the body of
     the function.
 
+Up: [Functions](Functions)
+
 Next: [Typedef](Typedef)
