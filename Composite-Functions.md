@@ -21,22 +21,3 @@ fn map {
   * When the formal argument is a structure containing variables, the actual argument must match in type
     and the equivalent components of the actual argument are bound to the variables in the body of
     the function.
-
-# A Type Language
-
-For declaring new composite types. For example if we didn't have lists built in:
-```
-typedef list(t) { pair(t, list(t)) | null }
-```
-Creates a new type `list(t)` (list of t) and two constructors `pair` and `null` that construct
-values of that type. This plays well with the pattern matching above:
-```
-fn map {
-    (f, null) { null }
-    (f, pair(h, t)) { pair(f(h), map(f, t)) }
-}
-```
-
-The `typedef` part of this is in fact already done, but without the argument pattern
-matching of functions it's of limited utility so I'm leaving it in the to-do section
-for now.
