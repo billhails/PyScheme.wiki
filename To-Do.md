@@ -1,5 +1,16 @@
 More of a wish-list than a plan, but I'd like to implement the rest of F-natural, specifically:
 
+# Strings as Lists of Chars
+
+Given we have lists, it would be nice if we could avail ourselves of them to implement strings.
+So for example
+```
+"Hello," @@ " world!"
+```
+and
+```
+length("hello")
+```
 
 # Curried Composite Functions
 
