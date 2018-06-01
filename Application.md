@@ -13,4 +13,4 @@ is `5`.
 This would be totally crazy without a separate type checker which deduces the type of `adder` to be
 `int -> int -> int` before allowing this.
 
-Next: [First Class Environments](First-Class-Environments)
+Next: [Composite Functions](Composite-Functions)
