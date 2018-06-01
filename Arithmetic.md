@@ -18,4 +18,6 @@ Standard operators are (or will be)
 * `%` modulus
 * `**` exponentiation
 
+Up: [Home](Home)
+
 Next: [Strings and Chars](Strings-and-Chars)
