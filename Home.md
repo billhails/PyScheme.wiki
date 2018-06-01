@@ -5,22 +5,5 @@ Wherever possible an attempt has been made to mimic the standard C family syntax
 of code delimited by curly braces. The standard syntax should make the language immediately
 accessible.
 
-* [Comments](Comments)
-* [Arithmetic](Arithmetic)
-* [Strings and Chars](Strings-and-Chars)
-* [Boolean Operations](Boolean-Operations)
-* [Lists](Lists)
-* [Conditionals](Conditionals)
-* [Definition](Definition)
-* [Functions](Functions)
-  * [Closure](Closure)
-  * [Currying](Currying)
-  * [Over-complete Function Application](Application)
-  * [Composite Functions](Composite-Functions)
-* [Typedef](Typedef)
-* [First Class Environments](First-Class-Environments)
-* [Then and Back](Then-and-Back)
-* [Here](Here)
-* [Strong, Implicit Type Checking](Strong-Implicit-Type-Checking)
-* [Odd Corners](Odd-Corners)
-* [To Do](To-Do)
+
+Next: [Comments](Comments)
