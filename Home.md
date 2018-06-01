@@ -16,6 +16,8 @@ accessible.
   * [Closure](Closure)
   * [Currying](Currying)
   * [Over-complete function application](Application)
+  * [Composite Functions](Composite-Functions)
+* [Typedef](Typedef)
 * [First Class Environments](First-Class-Environments)
 * [Chronological Backtracking](Chronological-Backtracking)
 * [Strong, Implicit Type Checking](Strong-Implicit-Type-Checking)
