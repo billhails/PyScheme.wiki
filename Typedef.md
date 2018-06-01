@@ -5,13 +5,14 @@ typedef lst(t) { pair(t, lst(t)) | null }
 Creates a new type `lst(t)` (list of t) and two constructors `pair` and `null` that construct
 values of that type. This plays well with the pattern matching discussed previously:
 ```
-fn map {
+fn lst_map {
     (f, null) { null }
-    (f, pair(h, t)) { pair(f(h), map(f, t)) }
+    (f, pair(h, t)) { pair(f(h), lst_map(f, t)) }
 }
 ```
-Note the type of map is polymorphic: `(a -> b) -> lst(a) -> lst(b)` i.e. "a function that takes (a function
-that takes a type a and returns a type b) and returns (a function that takes a list of type a and returns a list of type b)" (see [Type Notation](Type-Notation) for a discussion of `->`).
+Note the type of `lst_map` is polymorphic: `(a -> b) -> lst(a) -> lst(b)` i.e. "a function that takes
+(a function that takes a type a and returns a type b) and returns (a function that takes a list of type
+a and returns a list of type b)" (see [Type Notation](Type-Notation) for a discussion of `->`).
 
 Here's another example, using typedef to create an enumeration:
 ```
