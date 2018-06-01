@@ -23,7 +23,7 @@ fn map {
     the function.
 
 > Under the hood, the pattern matching of formal and actual arguments uses `then` between the
-alternative function definitions, and `back` if a pattern match fails (see [Then and Back](Then-and-Back)
+alternative function definitions, and `back` if a pattern match fails (see [Then and Back](Then-and-Back))
 opening the possibility of a limited type of logic programming.
 
 Up: [Functions](Functions)
