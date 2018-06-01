@@ -21,3 +21,5 @@ fn map {
   * When the formal argument is a structure containing variables, the actual argument must match in type
     and the equivalent components of the actual argument are bound to the variables in the body of
     the function.
+
+Next: [Typedef](Typedef)
