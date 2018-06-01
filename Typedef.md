@@ -61,5 +61,4 @@ fn len_or_val {
     (type_b(v)) { strlen(v) }
 }
 ```
-Which is of type `either(int, string) -> int`, assuming we had `strlen` (see [Type Notation](Type-Notation)
-for a discussion of `->`).
+Which is of type `either(int, string) -> int`, assuming we had `strlen`.
