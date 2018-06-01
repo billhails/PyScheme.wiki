@@ -13,4 +13,6 @@ y; // 12
 ```
 The language does not permit variable assignment.
 
+Up: [Home](Home)
+
 Next: [Functions](Functions)
