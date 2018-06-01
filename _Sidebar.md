@@ -1,4 +1,4 @@
-# F♮ Putting the `fun` back in to Functional Programming.
+#### F♮ - Putting the `fun` back in to Functional Programming.
 
 * [Comments](Comments)
 * [Arithmetic](Arithmetic)
