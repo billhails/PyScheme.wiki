@@ -27,6 +27,11 @@ x be 4 (which repeatedly backtracks into `one_of` until `one_of` returns 4) then
 One other detail, in order to truly implement backtracking, if a `define` is backtracked through, the
 definition is undone.
 
+It should be pointed out that chronological backtracking is far more than some kind of `try/throw/catch`.
+In some sense it is like `try/throw/catch` but the `try/catch` (the `then`) can be done at any chronologically
+previous point in the process, not just within some stack-based scope. a `back` will backtrack to the previously
+executed `then` *anywhere* in the code.
+
 > Under the hood this is an implementation of the construct `amb` from the classic
 > [SICP (Ch 4, S 3)](https://mitpress.mit.edu/sites/default/files/sicp/full-text/book/book-Z-H-28.html#%_sec_4.3)
 
