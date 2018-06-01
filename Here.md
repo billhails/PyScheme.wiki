@@ -15,6 +15,8 @@ here(
 returns 3. The continuation is first class like any other function and can be passed to other functions,
 stored in variables, called later etc.
 
+> `here` is called `call-with-current-continuation`, or `call/cc` in other languages.
+
 Up: [Home](Home)
 
 Next: [Strong, Implicit Type Checking](Strong-Implicit-Type-Checking)
