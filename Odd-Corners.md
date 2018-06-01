@@ -32,4 +32,6 @@ is immediately evaluated and the result is assigned; and if an arbitrary express
 of zero arguments, the result is just the expression. All of the above problems go away, at the expense
 of the language allowing a couple of apparently odd constructs.
 
+Up: [Home](Home)
+
 Next: [To Do](To-Do)
