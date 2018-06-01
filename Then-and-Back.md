@@ -32,4 +32,4 @@ definition is undone.
 
 Up: [Home](Home)
 
-Next: [Strong Implicit Type Checking](Strong-Implicit-Type-Checking)
+Next: [Here](Here)
