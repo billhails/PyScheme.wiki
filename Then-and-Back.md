@@ -29,7 +29,7 @@ definition is undone.
 
 It should be pointed out that chronological backtracking is far more than some kind of `try/throw/catch`.
 In some sense it is like `try/throw/catch` but the `try/catch` (the `then`) can be done at any chronologically
-previous point in the process, not just within some stack-based scope. a `back` will backtrack to the previously
+previous point in the process, not just within some stack-based scope. A `back` will backtrack to the previously
 executed `then` *anywhere* in the code.
 
 > Under the hood this is an implementation of the construct `amb` from the classic
