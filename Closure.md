@@ -11,4 +11,6 @@ add2(3);
 ```
 is `5`.
 
+Up: [Functions](Functions)
+
 Next: [Currying](Currying)
