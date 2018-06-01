@@ -20,4 +20,6 @@ fn factorial (n) {
 ```
 is completely equivalent and in fact is re-written to the above `define` form before evaluation.
 
+Up: [Home](Home)
+
 Next: [Closure](Closure)
