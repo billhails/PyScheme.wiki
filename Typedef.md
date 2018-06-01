@@ -39,4 +39,6 @@ fn insert {
     }
 }
 ```
+Again the type of insert is polymorphic: `t -> tree(t) -> tree(t)`
+
 Coping with the value already being in the tree is left as an exercise for the reader :-)
