@@ -11,7 +11,7 @@ adder(2, 3);
 is `5`.
 
 This would be totally crazy without a separate type checker which deduces the type of `adder` to be
-`int -> int -> int` before allowing this.
+`int -> int -> int` before allowing this (see [Type Notation](Type-Notation) for a discussion of `->`).
 
 Up: [Functions](Functions)
 
