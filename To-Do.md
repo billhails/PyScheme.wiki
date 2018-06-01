@@ -33,4 +33,10 @@ fn integersFrom(n) {
     n @ integersFrom(n + 1)
 }
 ```
+
+# Bytecode Compiler
+
+This is a bit of a stretch, but it is at least possible to write a bytecode generator in Python that could
+output something runnable by a separate bytecode interpreter. see my [blog](http://www.billhails.net/an-abstract-machine/) for more ideas.
+
 Up: [Home](Home)
