@@ -5,9 +5,7 @@ fn add(x, y) {
     x + y
 }
 ```
-the type of `add` is `int -> int -> int`, i.e. a function taking an int that produces a function taking an int
-that produces an int (the `->` function operator is right-associative, so the type of `add` is in fact
-`int -> (int -> int)` if you make the operator binding explicit.) This is cool because the type checker can
+the type of `add` is `int -> int -> int`, (see [Type Notation](Type-Notation).) This is cool because the type checker can
 then correctly type check curried function application.
 
 However there is a bit of a problem. What is the type of `fn x () { 12 }`? It looks like a function, but there
