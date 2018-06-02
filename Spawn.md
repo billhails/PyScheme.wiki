@@ -40,6 +40,9 @@ b
 120
 720
 ```
+
+To complement `spawn` there is the keyword `exit` that terminates the current thread.
+
 Up: [Home](Home)
 
 Next: [Strong, Implicit Type Checking](Strong-Implicit-Type-Checking)
