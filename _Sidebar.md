@@ -17,6 +17,7 @@
 * [First Class Environments](First-Class-Environments)
 * [Then and Back](Then-and-Back)
 * [Here](Here)
+* [Spawn](Spawn)
 * [Strong, Implicit Type Checking](Strong-Implicit-Type-Checking)
 * [Odd Corners](Odd-Corners)
 * [To Do](To-Do)
