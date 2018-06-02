@@ -1,4 +1,4 @@
-#### F♮ - Putting the `fun` back in to Functional Programming.
+#### F♮ - Putting the `fn` back into Functional Programming.
 
 * [Home](Home)
 * [Comments](Comments)
