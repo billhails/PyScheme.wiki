@@ -41,7 +41,22 @@ fn insert {
         }
     }
 }
+
+insert(1, insert(3, insert(2, insert(4, leaf))));
 ```
+is
+```
+branch(
+    branch(
+        branch(leaf, 1, leaf),
+        2,
+        branch(leaf, 3, leaf)
+    ),
+    4,
+    leaf
+)
+```
+
 Again the type of insert is polymorphic: `t -> tree(t) -> tree(t)`, e.g. it doesn't care what type
 `t` is, as long as it's consistent and supports the < operator.
 
