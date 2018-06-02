@@ -1,9 +1,17 @@
-Strings are currently just using the underlying python strings.
-If I get my wish then they will be re-implemented as lists of char with
-special-case i/o, and for that reason I haven't added any string operations
-beyond equality testing, as they'd likely all have to change.
+Strings are lists of chars
 
-To that end, chars are a separate type from strings, and I use the C convention
+Given we have lists, it made sense to avail ourselves of them to implement strings.
+So for example:
+```
+"Hello," @@ " world!"
+```
+and
+```
+length("hello")
+```
+See [Lists](Lists) for `@@` etc.
+
+We use the C convention
 of single quotes (`'a'`) to delimit chars and double quotes (`"hello!"`) to delimit strings.
 
 Up: [Home](Home)
