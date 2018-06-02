@@ -10,6 +10,8 @@ Given the above, you can create a `lst` of integers like this:
 lst(1, lst(2, lst(3 null)))
 ```
 
+Much like constants, type constructors can be used in the formal arguments to composite functions, where they
+act as templates for the actual arguments.
 This plays well with the pattern matching discussed previously:
 ```
 fn lst_map {
