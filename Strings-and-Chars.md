@@ -9,6 +9,8 @@ and
 ```
 length("hello")
 ```
+both work, and we get those, and all the other list operations on strings for free.
+
 See [Lists](Lists) for `@@` etc.
 
 We use the C convention
