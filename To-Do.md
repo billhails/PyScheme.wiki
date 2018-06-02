@@ -12,11 +12,6 @@ and
 length("hello")
 ```
 
-# Curried Composite Functions
-
-Currently composite functions cannot be curried or over-applied. This is a bug not a feature,
-as the type-checker allows it.
-
 # One-way Unification of Environments
 
 The type checker requires that an environment used to prototype (type-hint) another environment
