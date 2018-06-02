@@ -1,4 +1,4 @@
-Strings are lists of chars
+Strings are lists of chars.
 
 Given we have lists, it made sense to avail ourselves of them to implement strings.
 So for example:
