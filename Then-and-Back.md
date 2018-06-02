@@ -1,3 +1,7 @@
+> Chronological Backtracking means exactly that: winding back the clock to a previous stage in the computation.
+It has numerous applications, particularily in complex problem-solving where the problem space must
+be searched.
+
 The language supports chronological backtracking with two keywords: `then` and `back`. `then` behaves
 syntactically as a binary operator. It evaluates and returns its lhs, but if backtracked to, it evaluates and
 returns its rhs. The keyword `back` causes immediate backtracking. Here's an example from the tests:
