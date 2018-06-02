@@ -1,5 +1,11 @@
 Anonymous functions can be created with the `fn` keyword:
 ```
+fn (x) { x * x }(5);
+```
+is `25`. In this example the anonymous function was immediately invoked with argument `5`.
+
+You can of course name your functions with `define`:
+```
 define factorial = fn (n) {
     if (n == 0) {
         1
