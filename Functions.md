@@ -1,6 +1,11 @@
 Anonymous functions can be created with the `fn` keyword:
 ```
-fn (x) { x * x }(5);
+fn (x) { x * x };
+```
+
+Anonymous functions can be passed as variables, or immediately invoked as here:
+```
+fn (x) { x * x } (5);
 ```
 is `25`. In this example the anonymous function was immediately invoked with argument `5`.
 
