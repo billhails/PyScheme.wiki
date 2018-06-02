@@ -5,6 +5,11 @@ typedef lst(t) { pair(t, lst(t)) | null }
 Creates a new type `lst(t)` (list of t) and two constructors `pair` and `null` that construct
 values of that type. `t` is a *type variable* and stands for any type during the definition.
 
+Given the above, you can create a `lst` of integers like this:
+```
+lst(1, lst(2, lst(3 null)))
+```
+
 This plays well with the pattern matching discussed previously:
 ```
 fn lst_map {
