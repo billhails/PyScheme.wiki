@@ -7,7 +7,7 @@ Anonymous functions can be passed as variables, or immediately invoked as here:
 ```
 fn (x) { x * x } (5);
 ```
-is `25`. In this example the anonymous function was immediately invoked with argument `5`.
+is `25`.
 
 You can of course name your functions with `define`:
 ```
