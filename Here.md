@@ -19,4 +19,4 @@ stored in variables, called later etc.
 
 Up: [Home](Home)
 
-Next: [Strong, Implicit Type Checking](Strong-Implicit-Type-Checking)
+Next: [Spawn](Spawn)
