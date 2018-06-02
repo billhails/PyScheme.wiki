@@ -64,7 +64,7 @@ branch(
 ```
 
 Again the type of insert is polymorphic: `t -> tree(t) -> tree(t)`, e.g. it doesn't care what type
-`t` is, as long as it's consistent and supports the < operator.
+`t` is, as long as it's consistent and supports the `<` operator.
 
 Coping with the value already being in the tree is left as an exercise for the reader :-)
 
