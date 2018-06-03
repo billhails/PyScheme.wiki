@@ -1,4 +1,4 @@
-Functions can be curried, For example:
+Functions can be [curried](https://en.wikipedia.org/wiki/Currying), For example:
 ```
 fn map(f, l) {
     if (l == []) {
