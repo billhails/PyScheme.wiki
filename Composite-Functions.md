@@ -22,7 +22,8 @@ fn map {
     and the equivalent components of the actual argument are bound to the variables in the body of
     the function.
 
-This can be very powerful. Here's an example of quicksort from the tests:
+This can be very powerful. Here's an implementation of [quicksort](https://en.wikipedia.org/wiki/Quicksort)
+from the tests:
 ```
 {
     define unsorted = ["hello", "goodbye", "here", "there", "everywhere"];
