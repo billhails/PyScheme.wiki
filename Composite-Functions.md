@@ -60,7 +60,8 @@ results in `["everywhere", "goodbye", "hello", "here", "there"]`.
 
 The original functional algorithm was pilfered from
 [here](https://www.objc.io/blog/2014/10/20/functional-snippet-3-functional-quicksort/). I believe
-that is written in swift, and it's nice that our implementation is even more succinct than that.
+that is written in swift, and it's nice that our implementation is more succinct, readable and importantly
+more generic than that.
 
 Note we're currying `ge` and `lt` with the `pivot` and passing the curried function to `filter`, and
 that `filter` is just removing items from its argument list for which the argument function return `false`.
