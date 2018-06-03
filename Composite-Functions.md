@@ -1,4 +1,4 @@
-Very much in the style of ML, you can write `factorial` as
+Very much in the style of [ML](https://en.wikipedia.org/wiki/ML_(programming_language)), you can write `factorial` as
 ```
 fn factorial {
     (0) { 1 }
