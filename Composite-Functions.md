@@ -29,6 +29,9 @@ can be curried, they can not be curried at the top level of the read eval print 
 require backtracking beyond the current expression. TL;DR: wrap your currying and use of curried composite
 functions in a nest (between `{` and `}`.)
 
+Additionally, only these composite functions currently support structures and constants as formal arguments.
+They are significantly slower and I didn't want to burden normal lambda functions with a feature they have
+little use for. Of course in a later iteration this may change.
 
 Up: [Functions](Functions)
 
