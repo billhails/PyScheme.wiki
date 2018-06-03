@@ -11,6 +11,9 @@ add2(3);
 ```
 is `5`.
 
+The inner anonymous function returned by `adder` captures the argument value of `x = 2` and
+when later invoked adds that to its argument `y`.
+
 Up: [Functions](Functions)
 
 Next: [Currying](Currying)
