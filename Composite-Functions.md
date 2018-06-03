@@ -16,11 +16,12 @@ fn map {
 
 #### Points to Note
 * The function is defined with a name, name but the arguments are in separate clauses within the function body like a case statement.
-* Formal arguments can be constants, and they can be structures such as lists.
-  * When the formal argument is a constant like `0` or `[]`, the actual argument must equal the formal argument.
-  * When the formal argument is a symbol, it is bound to its actual argument in the normal way.
-  * When the formal argument is a structure containing variables, the actual argument must match in type
-    and the equivalent components of the actual argument are bound to the variables.
+* Formal arguments can be symbols, constants, or structures such as lists.
+  * When the formal argument is a constant like `0`, the actual argument must equal the formal argument.
+  * When the formal argument is a symbol like `f`, it is bound to its actual argument in the normal way.
+  * When the formal argument is a structure containing variables like `h @ t`, the actual argument must
+    match the structure of the formal argument and the equivalent components of the actual argument are
+    bound to the variables.
 
 This can be very powerful. Here's an implementation of [quicksort](https://en.wikipedia.org/wiki/Quicksort)
 from the tests:
