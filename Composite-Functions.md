@@ -22,6 +22,48 @@ fn map {
     and the equivalent components of the actual argument are bound to the variables in the body of
     the function.
 
+This can be very powerful. Here's an example of quicksort from the tests:
+```
+{
+    define unsorted = ["hello", "goodbye", "here", "there", "everywhere"];
+
+    fn qsort {
+        ([]) { [] }
+        (pivot @ rest) {
+            define lesser = filter(ge(pivot), rest);
+            define greater = filter(lt(pivot), rest);
+            qsort(lesser) @@ [pivot] @@ qsort(greater)
+        }
+    }
+    
+    fn lt(a, b) { a < b }
+    
+    fn ge(a, b) { a >= b }
+    
+    fn filter {
+        (f, []) { [] }
+        (f, h @ t) {
+            if (f(h)) {
+                h @ filter(f, t)
+            } else {
+                filter(f, t)
+            }
+        }
+    }
+    
+    qsort(unsorted);
+}
+```
+results in `["everywhere", "goodbye", "hello", "here", "there"]`.
+
+The original functional algorithm was pilfered from
+[here](https://www.objc.io/blog/2014/10/20/functional-snippet-3-functional-quicksort/). I believe
+that is written in swift, and it's nice that our implementation is even more succinct than that.
+
+Note we're currying `ge` and `lt` with the `pivot` and passing the curried function to `filter`
+(just like we did with `mul` in the previous `map` example), and that `filter` is just removing items
+from its argument list for which the argument function return `false`.
+
 Under the hood, the pattern matching of formal and actual arguments uses `then` between the
 alternative function applications, and `back` if a pattern match fails (see [Then and Back](Then-and-Back))
 opening the possibility of a limited type of logic programming. This means that while composite functions
