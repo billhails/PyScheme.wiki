@@ -37,17 +37,11 @@ result in `unknown`, so unless you explicitly introduce the value you do not nee
 
 Equality of booleans in a three-valued logic system could be tricky, specifically if `unknown` means "either
 `true` or `false`" then `any_boolean == unknown` should be `unknown`, but given we need a way to test
-for `unknown`, I've chosen the simpler option:
-
-| `eq` |  |  |
-|------|--|--|
-| `unknown` | `unknown` | `true` |
-| `unknown` | `true` | `false` |
-| `unknown` | `false` | `false` |
+for `unknown`, I've chosen the simpler option where `true == true`, `false == false` and `unknown == unknown`.
 
 This makes possible things like `result == unknown and back` (see later for `then` and `back`)
-which might be useful in decidability algorithms. If you actually want that "correct" behaviour,
-you can say `not (a xor b)`.
+which might be useful in decidability algorithms. If you actually want that more "correct" behaviour
+when comparing booleans with `unknown`, you can replace `a == b` with `not (a xor b)`.
 
 Up: [Home](Home)
 
