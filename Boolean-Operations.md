@@ -46,7 +46,8 @@ for `unknown`, I've chosen the simpler option:
 | `unknown` | `false` | `false` |
 
 This makes possible things like `result == unknown and back` (see later for `then` and `back`)
-which might be useful in decidability algorithms.
+which might be useful in decidability algorithms. If you actually want that "correct" behaviour,
+you can say `not (a xor b)`.
 
 Up: [Home](Home)
 
