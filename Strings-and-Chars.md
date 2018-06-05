@@ -18,4 +18,4 @@ of single quotes (`'a'`) to delimit chars and double quotes (`"hello!"`) to deli
 
 Up: [Home](Home)
 
-Next: [Boolean Operations](Boolean-Operations)
+Next: [Conditionals](Conditionals)
