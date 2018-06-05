@@ -20,4 +20,4 @@ Standard operators are
 
 Up: [Home](Home)
 
-Next: [Strings and Chars](Strings-and-Chars)
+Next: [Boolean Operations](Boolean-Operations)
