@@ -32,16 +32,12 @@ from the tests:
     fn qsort {
         ([]) { [] }
         (pivot @ rest) {
-            define lesser = filter(ge(pivot), rest);
-            define greater = filter(lt(pivot), rest);
+            define lesser = filter(pivot >=, rest)
+            define greater = filter(pivot <, rest)
             qsort(lesser) @@ [pivot] @@ qsort(greater)
         }
     }
-    
-    fn lt(a, b) { a < b }
-    
-    fn ge(a, b) { a >= b }
-    
+
     fn filter {
         (f, []) { [] }
         (f, h @ t) {
@@ -63,8 +59,8 @@ The original functional algorithm was pilfered from
 that is written in swift, and it's nice that our implementation is more succinct, readable and importantly
 more generic than that.
 
-Note we're currying `ge` and `lt` with the `pivot` and passing the curried function to `filter`, and
-that `filter` is just removing items from its argument list for which the argument function return `false`.
+Note we're currying `>=` and `<` with the `pivot` and passing the curried function to `filter`, and
+that `filter` is just removing items from its argument list for which its argument function returns `false`.
 
 Under the hood, the pattern matching of formal and actual arguments uses `then` between the
 alternative function applications, and `back` if a pattern match fails (see [Then and Back](Then-and-Back))
