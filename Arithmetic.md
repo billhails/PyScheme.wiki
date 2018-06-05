@@ -18,6 +18,8 @@ Standard operators are
 * `%` modulus
 * `**` exponentiation
 
+Currently F♮ only supports integer arithmetic but that is likely to change soon.
+
 Up: [Home](Home)
 
 Next: [Boolean Operations](Boolean-Operations)
