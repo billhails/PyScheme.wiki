@@ -51,4 +51,4 @@ is `[2, 3]`.
 
 Up: [Home](Home)
 
-Next: [Conditionals](Conditionals)
+Next: [Strings and Chars](Strings-and-Chars)
