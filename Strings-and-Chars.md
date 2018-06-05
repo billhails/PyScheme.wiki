@@ -14,7 +14,15 @@ both work, and we get those, and all the other list operations on strings for fr
 See [Lists](Lists) for `@@` etc.
 
 We use the C convention
-of single quotes (`'a'`) to delimit chars and double quotes (`"hello!"`) to delimit strings.
+of single quotes (`'a'`) to delimit chars and double quotes (`"hello!"`) to delimit strings, so
+```
+'H' @ "ello"
+```
+is how to build strings from chars, and
+```
+['H', 'i']
+```
+prints as `"Hi"`.
 
 Up: [Home](Home)
 
