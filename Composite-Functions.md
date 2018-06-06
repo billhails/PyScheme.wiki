@@ -62,6 +62,22 @@ more generic than that.
 Note we're currying `>=` and `<` with the `pivot` and passing the curried function to `filter`, and
 that `filter` is just removing items from its argument list for which its argument function returns `false`.
 
+Composite function arguments also admit the "wildcard" symbol `_`. This behaves as a constant which
+will match anything and, because it is a constant it doesn't get bound in the body of the function
+so can be used multiple times in an argument list to signify values we aren't interested in.
+For example here's an implementation of len over a homegrown list:
+```
+{
+    typedef lst(t) { pair(t, lst(t)) | null }
+
+    fn silly_len {
+        (null, _) { 0 }
+        (pair(_, t), _) { 1 + len(t) }
+    }
+}
+```
+This `silly_len` takes a second argument, which it ignores, as well as ignoring the value in the `pair`.
+
 Under the hood, the pattern matching of formal and actual arguments uses `then` between the
 alternative function applications, and `back` if a pattern match fails (see [Then and Back](Then-and-Back))
 opening the possibility of a limited type of logic programming. This means that while composite functions
