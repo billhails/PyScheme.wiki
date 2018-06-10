@@ -15,7 +15,8 @@ fn map {
 (see [Lists](Lists) for details of `[]` and `@`)
 
 #### Points to Note
-* The function is defined with a name, name but the arguments are in separate clauses within the function body like a case statement.
+* The function is defined with a name, name but the alternative arguments and function bodies are in
+separate clauses within the composite function, like a case statement.
 * Formal arguments can be symbols, constants, or structures such as lists.
   * When the formal argument is a constant like `0`, the actual argument must equal the formal argument.
   * When the formal argument is a symbol like `f`, it is bound to its actual argument in the normal way.
