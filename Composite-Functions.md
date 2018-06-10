@@ -68,18 +68,29 @@ will match anything and, because it is a constant it doesn't get bound in the bo
 and so can be used multiple times in an argument list to signify values we aren't interested in, without
 risking a "symbol already defined" error.
 
-For example here's an implementation of len over a homegrown `lst`:
+For example here's an implementation of len over a list:
 ```
-{
-    typedef lst(t) { pair(t, lst(t)) | null }
+fn len {
+    ([], _) { 0 }
+    (_ @ t, _) { 1 + len(t) }
+}
+```
+This `len` takes a second argument, which it completely ignores, as well as ignoring the value in the
+head of the list.
 
-    fn len {
-        (null, _) { 0 }
-        (pair(_, t), _) { 1 + len(t) }
+The structure in a formal argument to a composite function can be given an alias with `=`. This is only 
+necessary if you want to both access the components and treat the structure as a whole (to avoid copying it.)
+For example:
+```
+fn foo {
+    ([]) { [] }
+    (x = h @ t) {
+        // do stuff with h, t and x
     }
 }
 ```
-This `len` takes a second argument, which it completely ignores, as well as ignoring the value in the `pair`.
+In the second function clause, `h` and `t` are bound to the head and tail of the list as usual, but
+additionally `x` is bound to the whole argument list.
 
 Under the hood, the pattern matching of formal and actual arguments uses `then` between the
 alternative function applications, and `back` if a pattern match fails (see [Then and Back](Then-and-Back))
