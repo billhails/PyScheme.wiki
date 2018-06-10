@@ -60,6 +60,19 @@ Again the type of insert is polymorphic: `t -> tree(t) -> tree(t)`, e.g. it does
 
 Coping with the value already being in the tree is left as an exercise for the reader :-)
 
+## Predefined Types
+
+The basic built-in types `int`, `char`, `bool`, `nothing` and `list(t)` are available when you
+want to constrain the types in a typedef more tightly. For example:
+```
+typedef named_list(t) { named(list(char), list(t)) }
+```
+Additionally, the pseudo-type `string` is provided as an alias for `list(char)` so the following
+example does exactly the same thing as the previous one:
+```
+typedef named_list(t) { named(string, list(t)) }
+```
+
 ## Mixed Types
 It was noted earlier that lists for example can only be of a single type, but the `typedef`
 construct allows us to get around that restriction in a type safe way. For example:
