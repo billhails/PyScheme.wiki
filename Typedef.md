@@ -39,9 +39,11 @@ typedef tree(t) { branch(tree(t), t, tree(t)) | leaf }
 
 fn insert {
     (v, leaf) { branch(leaf, v, leaf) }
-    (v, branch(left, u, right)) {
+    (v, x = branch(left, u, right)) {
         if (v < u) {
             branch(insert(v, left), u, right)
+        } else if (v == u) {
+            x
         } else {
             branch(left, u, insert(v, right))
         }
@@ -57,8 +59,6 @@ branch(branch(branch(leaf, 1, leaf), 2, branch(leaf, 3, leaf)), 4, leaf)
 
 Again the type of insert is polymorphic: `t -> tree(t) -> tree(t)`, e.g. it doesn't care what type
 `t` is, as long as it's consistent and supports the `<` operator.
-
-Coping with the value already being in the tree is left as an exercise for the reader :-)
 
 ## Predefined Types
 
