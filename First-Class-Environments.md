@@ -70,7 +70,7 @@ env user extends a.b {
 
 user.test(4);
 ```
-is `14`.
+is `16`.
 
 Because nesting of environments can potentially shadow functions defined in enclosing environments, the
 variable `globalenv` is provided as a convenience in the global environment and bound to the global
