@@ -16,8 +16,8 @@ define utils = env {
 Note that the innermost `env` is declared to extend globalenv, rather than whatever the current
 environment may be.
 
-The file being loaded is only ever parsed once, and the AST is stored, though it will be type-checked
-and evaluated separately for each load.
+The file being loaded is only ever parsed once, and the AST is stored for later re-use, though it
+will be type-checked and evaluated separately for each load.
 
 The `load` directive allows an alias to be provided for the package/environment being loaded, so:
 ```
