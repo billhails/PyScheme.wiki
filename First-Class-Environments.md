@@ -91,4 +91,4 @@ is `[1]`.
 
 Up: [Home](Home)
 
-Next: [Then and Back](Then-and-Back)
+Next: [Load](Load)
