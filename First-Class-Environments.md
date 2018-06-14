@@ -27,6 +27,68 @@ env a {
 ```
 defines `a` as the environment.
 
+## Extending Other Environments
+
+By default, the environment constructed by `env` extends the current environment. However it may be advantageous
+to extend a different environment, so that we can have direct access to the content of that environment without
+needing to qualify access with dot notation. The `extends` qualifier does this. For example
+```
+env utils {
+    fn square(x) {
+        x * x
+    }
+}
+
+env user extends utils {
+    fn test(x) {
+        square(x)
+    }
+}
+
+user.test(5);
+```
+is `25`.
+
+The same dot notation can be used in locating the environment to be extended, but for the time being
+at least the components of the environment are limited to simple symbols.
+
+Another example:
+```
+define a = env {
+    define b = env {
+        define cube(x) {
+            x * x * x
+        }
+    }
+}
+
+env user extends a.b {
+    fn test(x) {
+        cube(x)
+    }
+}
+
+user.test(4);
+```
+is `14`.
+
+Because nesting of environments can potentially shadow functions defined in enclosing environments, the
+variable `globalenv` is provided as a convenience in the global environment and bound to the global
+environment. To be honest that is not much different than just saying `env globalenv {}` at the top-level,
+but it is ever so slightly more efficient (one less level of indirection.)
+
+Here's a rather perverse example of it in action:
+```
+env a {
+    fn pair(lst) { // shadows the global pair fn
+        globalenv.pair(lst) // calls the global pair fn
+    }
+}
+
+a.pair(1, []);
+```
+is `[1]`.
+
 Up: [Home](Home)
 
 Next: [Then and Back](Then-and-Back)
