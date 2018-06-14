@@ -14,6 +14,7 @@
   * [Over-complete Function Application](Application)
   * [Composite Functions](Composite-Functions)
 * [Typedef](Typedef)
+* [Load](Load)
 * [First Class Environments](First-Class-Environments)
 * [Then and Back](Then-and-Back)
 * [Here](Here)
