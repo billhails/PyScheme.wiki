@@ -13,27 +13,55 @@ evaluate `something`.
 One surprise, booleans can have a third value: `unknown`. Truth tables for the boolean operators involving
 `unknown` are as follows:
 
-| `and` |  |  |
-|-------|--|--|
-| `unknown` | `unknown` | `unknown` |
-| `unknown` | `true` | `unknown` |
-| `unknown` | `false` | `false` |
+### `and`
 
-| `or`  |  |  |
+| lhs | rhs | result |
 |-------|--|--|
+| `true` | `true` | `true` |
+| `true` | `unknown` | `unknown` |
+| `true` | `false` | `false` |
+| `unknown` | `true` | `unknown` |
+| `unknown` | `unknown` | `unknown` |
+| `unknown` | `false` | `false` |
+| `false` | `true` | `false` |
+| `false` | `unknown` | `false` |
+| `false` | `false` | `false` |
+
+### `or`
+
+| lhs | rhs | result |
+|-------|--|--|
+| `true` | `unknown` | `true` |
+| `true` | `true` | `true` |
+| `true` | `false` | `true` |
 | `unknown` | `unknown` | `unknown` |
 | `unknown` | `true` | `true` |
 | `unknown` | `false` | `unknown` |
+| `false` | `unknown` | `unknown` |
+| `false` | `true` | `true` |
+| `false` | `false` | `false` |
 
-| `xor` |  |  |
+### `xor`
+
+| lhs | rhs | result |
 |-------|--|--|
-| `unknown` | `unknown` | `unknown` |
+| `true` | `true` | `false` |
+| `true` | `unknown` | `unknown` |
+| `true` | `false` | `true` |
 | `unknown` | `true` | `unknown` |
+| `unknown` | `unknown` | `unknown` |
 | `unknown` | `false` | `unknown` |
+| `false` | `true` | `true` |
+| `false` | `unknown` | `unknown` |
+| `false` | `false` | `false` |
 
-| `not` |  |
+### `not`
+
+| rhs | result |
 |-------|--|
+| `true` | `false` |
 | `unknown` | `unknown` |
+| `false` | `true` |
 
 `unknown` cannot result from any boolean operation on known truth values and (so far) no comparison operators
 result in `unknown`, so unless you explicitly introduce the value you do not need to know about it.
