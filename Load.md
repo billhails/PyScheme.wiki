@@ -7,13 +7,13 @@ utils.sort.qsort([2, 4, 2, 1, 5])
 
 Internally that `load` statement is rewritten to
 ```
-define utils = env {
+define utils = env extends globalenv {
     define sort = env extends globalenv {
         // contents of file ./utils/sort.fn
     }
 }
 ```
-Note that the innermost `env` is declared to extend globalenv, rather than whatever the current
+Note that the environments are declared to extend globalenv, rather than whatever the current
 environment may be.
 
 The file being loaded is only ever parsed once, and the AST is stored for later re-use, though it
@@ -28,13 +28,42 @@ sorting.qsort([2, 1, 3, 5, 4]);
 
 That gets rewritten to:
 ```
-define sorting = env {
+define utils = env extends globalenv {
     define sort = env extends globalenv {
         // contents of ./utils/sort.fn
     }
-}.sort;
+};
+define sort = utils.sort;
 ```
-Note the dereferencing with `.sort` assigns the inner `sort` env to the `sorting` variable.
+Things get a bit more complicated when there are multiple imports. In fact all of the `import` statements
+are hoisted to the start of the current statement block and merged, so
+```
+import utils.sort;
+
+fn foo(x) { x }
+
+import utils.lists as lists;
+```
+is first rewritten to
+```
+import utils.sort;
+import utils.lists as lists;
+
+fn foo(x) { x }
+```
+then it becomes:
+```
+define utils = env extends globalenv {
+    define sort = env extends globalenv {
+        // contents of utils/sort.fn
+    };
+    define lists = env extends globalenv {
+        // contents of utils/lists.fn
+    }
+};
+define lists = utils.lists;
+```
+This is subject to change, we may only want the outermost `env` to extend `globalenv`.
 
 Up: [Home](Home)
 
