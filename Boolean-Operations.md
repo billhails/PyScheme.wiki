@@ -7,7 +7,7 @@ is `false`. You receive similarly sensible results for `or` `not` and `xor`, and
 ```
 is `true`.
 
-Evaluation of boolean operators are short circuited appropriately so `true or something` will not
+Evaluation of boolean operators is short circuited appropriately so `true or something` will not
 evaluate `something`.
 
 One surprise, booleans can have a third value: `unknown`. Truth tables for the boolean operators involving
