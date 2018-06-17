@@ -89,6 +89,42 @@ a.pair(1, []);
 ```
 is `[1]`.
 
+## Explicitly Prototyping an Environment
+
+Rather than using one environment as a template for another, it's possible to explicitly declare a prototype
+for a set of environments. As an example:
+```
+prototype foo {
+    map: (#a -> #b) -> list(#a) -> list(#b);
+}
+
+env bar {
+    fn map {
+        (f, []) { [] }
+        (f, h @ t) { f(h) @ map(f, t) }
+    }
+    
+    fn other(x) { x }
+}
+
+fn x (mapper: foo) {
+    mapper.map(1+, [1, 2, 3])
+}
+
+x(bar);
+```
+The `prototype foo` declares a prototype environment `foo` containing a `map` entry. Rather
+than writing the body of the function `map` we supply its type in the standard [Type Notation](Type-Notation)
+as `(#a -> #b) -> list(#a) -> list(#b)` e.g. a function taking a function that maps an `#a` to a `#b` and
+produces a function that takes a list of `#a` and produces a list of `#b`. Note the hashes which identify type
+variables.
+
+This syntax is slightly at odds with the typedef syntax and I may change that syntax to be more consistent,
+as it's somewhat easier to read.
+
+Another important advantage of prototypes over templates is that only the declared types are checked. The
+extra function `other` in `env bar` does not cause a type error when `bar` is type checked.
+
 Up: [Home](Home)
 
 Next: [Load](Load)
