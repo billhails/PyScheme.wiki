@@ -1,9 +1,9 @@
 You can declare new composite types. For example if we didn't have lists built in:
 ```
-typedef lst(t) { pair(t, lst(t)) | null }
+typedef lst(#t) { pair(#t, lst(#t)) | null }
 ```
-Creates a new type `lst(t)` (list of t) and two constructors `pair` and `null` that construct
-values of that type. `t` is a *type variable* and stands for any type during the definition.
+Creates a new type `lst(#t)` (list of t) and two constructors `pair` and `null` that construct
+values of that type. `#t` is a *type variable* and stands for any type during the definition.
 
 Given the above, you can create a `lst` of integers like this:
 ```
@@ -35,7 +35,7 @@ fn colour_to_string {
 
 And another, creating a binary tree with an insert function
 ```
-typedef tree(t) { branch(tree(t), t, tree(t)) | leaf }
+typedef tree(#t) { branch(tree(#t), #t, tree(#t)) | leaf }
 
 fn insert {
     (v, leaf) { branch(leaf, v, leaf) }
@@ -65,19 +65,19 @@ Again the type of insert is polymorphic: `t -> tree(t) -> tree(t)`, e.g. it does
 The basic built-in types `int`, `char`, `bool`, `nothing` and `list(t)` are available when you
 want to constrain the types in a typedef more tightly. For example:
 ```
-typedef named_list(t) { named(list(char), list(t)) }
+typedef named_list(#t) { named(list(char), list(#t)) }
 ```
 Additionally, the pseudo-type `string` is provided as an alias for `list(char)` so the following
 example does exactly the same thing as the previous one:
 ```
-typedef named_list(t) { named(string, list(t)) }
+typedef named_list(#t) { named(string, list(#t)) }
 ```
 
 ## Mixed Types
 It was noted earlier that lists for example can only be of a single type, but the `typedef`
 construct allows us to get around that restriction in a type safe way. For example:
 ```
-typedef either(t, u) { type_a(t) | type_b(u) }
+typedef either(#t, #u) { type_a(#t) | type_b(#u) }
 ```
 Allows us to create lists like:
 ```
