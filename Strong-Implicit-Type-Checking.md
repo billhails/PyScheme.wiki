@@ -70,9 +70,6 @@ as `(#a -> #b) -> list(#a) -> list(#b)` e.g. a function taking a function that m
 produces a function that takes a list of `#a` and produces a list of `#b`. Note the hashes which identify type
 variables.
 
-This syntax is slightly at odds with the typedef syntax and I may change that syntax to be more consistent,
-as it's somewhat easier to read.
-
 Another important advantage of prototypes over templates is that only the declared types are checked. The
 extra function `other` in `env bar` does not cause a type error when `bar` is type checked.
 
