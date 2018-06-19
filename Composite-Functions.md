@@ -63,6 +63,8 @@ more generic than that.
 Note we're currying `>=` and `<` with the `pivot` and passing the curried function to `filter`, and
 that `filter` is just removing items from its argument list for which its argument function returns `false`.
 
+## Wildcard
+
 Composite function arguments also admit the "wildcard" symbol `_`. This behaves as a constant which
 will match anything and, because it is a constant it doesn't get bound in the body of the function
 and so can be used multiple times in an argument list to signify values we aren't interested in, without
@@ -91,6 +93,22 @@ fn foo {
 ```
 In the second function clause, `h` and `t` are bound to the head and tail of the list as usual, but
 additionally `x` is bound to the whole argument list.
+
+## Pseudo-unification
+
+Given the pattern matching done by composite functions, we can get a little extra functionality by allowing
+duplicate formal arguments. If a duplicate argument is seen, then the value must be the same for each
+argument or the match will fail. This becomes powerful in combination with the decomposition of structures,
+for example here's an implementation of `member`, making use of this feature.
+```
+fn member { // is x a member of a list
+    (x, [])    { false }
+    (x, x @ t) { true }
+    (x, _ @ t) { member(x, t) }
+}
+```
+
+## Implementation
 
 Under the hood, the pattern matching of formal and actual arguments uses `then` between the
 alternative function applications, and `back` if a pattern match fails (see [Then and Back](Then-and-Back))
