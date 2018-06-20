@@ -3,7 +3,7 @@ You can declare new composite types. For example if we didn't have lists built i
 typedef lst(#t) { pair(#t, lst(#t)) | null }
 ```
 Creates a new type `lst(#t)` (list of t) and two constructors `pair` and `null` that construct
-values of that type. `#t` is a *type variable* and stands for any type during the definition.
+values of that type.`#t` is a *type variable* and stands for any type during the definition.
 
 Given the above, you can create a `lst` of integers like this:
 ```
@@ -32,6 +32,8 @@ fn colour_to_string {
     (blue) { "blue" }
 }
 ```
+Type constructors that take no arguments, like `red`, `green` and `blue` above, behave as constants of
+the given type (`colours` in this case.)
 
 And another, creating a binary tree with an insert function
 ```
