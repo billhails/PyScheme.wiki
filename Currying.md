@@ -45,7 +45,8 @@ map(2 * 3 + 1 +, [1, 2, 3, 4]); // => [8, 9, 10, 11]
 
 That is because the curried expression parses as `((2 * 3) + 1) +`. However
 something like `2 + 2 *` would parse as `2 + (2 *)` and would fail to type check
-because the curried `(2 *)` is a function `int -> int` and you can't add an int to a function.
+because the curried `(2 *)` is a function `int -> int` and you can't add an int to a function
+(see [Type Notation](Type-Notation) for an explanation of `int -> int`.)
 
 Similarly, this works:
 ```
