@@ -108,16 +108,26 @@ fn member { // is x a member of a list
 }
 ```
 
-## Implementation
+> ## Implementation
 
-Under the hood, the pattern matching of formal and actual arguments uses `then` between the
-alternative function applications, and `back` if a pattern match fails (see [Then and Back](Then-and-Back))
-opening the possibility of a limited type of logic programming. This means that while composite functions
+> This section won't make much sense if you are reading through the wiki for the first time. You can
+skip it for now and come back later.
+
+> Under the hood, the pattern matching of formal and actual arguments uses the control mechanisms of `then`
+between the alternative function applications, and `back` if a pattern match fails
+(see [Then and Back](Then-and-Back)).
+To avoid confusion with the normal behaviour of `then` and `back` an automatic
+[green cut](https://en.wikipedia.org/wiki/Cut_(logic_programming)#Green_cut) is inserted at the
+start of each function body in a composite, reached when the pattern matches.
+A later development iteration may make this behaviour optional per composite, opening the
+possibility for a limited form of logic programming.
+
+> This means that while composite functions
 can be curried, they can not be curried at the top level of the read eval print loop, because that would
 require backtracking beyond the current expression. TL;DR: wrap your currying and use of curried composite
 functions in a nest (between `{` and `}`.)
 
-Additionally, only these composite functions currently support structures and constants as formal arguments.
+> Additionally, only these composite functions currently support structures and constants as formal arguments.
 They are significantly slower and I didn't want to burden normal lambda functions with a feature they have
 little use for. Of course in a later iteration this may change.
 
