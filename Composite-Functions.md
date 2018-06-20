@@ -97,9 +97,9 @@ additionally `x` is bound to the whole argument `h @ t`.
 ## Pseudo-unification
 
 Given the pattern matching done by composite functions, we can get a little extra functionality by allowing
-duplicate formal arguments. If a duplicate argument is seen, then the value must be the same for each
-argument or the match will fail. This becomes powerful in combination with the decomposition of structures,
-for example here's an implementation of `member`, making use of this feature.
+duplicate variables in the formal arguments. If a duplicate variable is seen, then the value must be the same
+for each equivalent actual argument or the match will fail. This becomes powerful in combination with the
+decomposition of structures, for example here's an implementation of `member`, making use of this feature.
 ```
 fn member { // is x a member of a list
     (x, [])    { false }
