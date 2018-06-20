@@ -62,6 +62,11 @@ branch(branch(branch(leaf, 1, leaf), 2, branch(leaf, 3, leaf)), 4, leaf)
 Again the type of insert is polymorphic: `t -> tree(t) -> tree(t)`, e.g. it doesn't care what type
 `t` is, as long as it's consistent and supports the `<` operator.
 
+As a final, more complete example,
+[this gist](https://gist.github.com/billhails/a60523cfb0eac708bf90c9b65a74d21a) which
+is copied from a running test,
+shows a lambda interpreter for a very small language written in F♮ making use of typedef.
+
 ## Predefined Types
 
 The basic built-in types `int`, `char`, `bool`, `nothing` and `list(t)` are available when you
