@@ -40,6 +40,11 @@ produces `23`. Note that the variable `e` was hinted as an `env_a`, but the func
 still works because `env_a` declares the same values, with the same types, as `env_b` So `env_a` is acting as a
 "template".
 
+> **Implementation Note** The existence of first class environments in F♮ is why the type checker was
+described as a "slightly extended" implementation of the standard algorithm: the "type" of an environment
+is precisely the type environment constructed while type checking it, so it's not possible to correctly
+type check a function applied to an environment without declaring which environment.
+
 ## Explicitly Prototyping an Environment
 
 Rather than using one environment as a template for another, it's possible to explicitly declare a prototype
