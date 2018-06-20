@@ -6,12 +6,12 @@ fn adder(x) {
 }
 
 define add2 = adder(2);
+define add3 = adder(3);
 
-add2(3);
+add2(3); // 5
+add3(3); // 6
 ```
-is `5`.
-
-The inner anonymous function returned by `adder` captures the argument value of `x = 2` and
+The inner anonymous function returned by `adder` captures the argument value of `x` and
 when later invoked adds that to its argument `y`.
 
 Up: [Functions](Functions)
