@@ -92,7 +92,7 @@ fn foo {
 }
 ```
 In the second function clause, `h` and `t` are bound to the head and tail of the list as usual, but
-additionally `x` is bound to the whole argument list.
+additionally `x` is bound to the whole argument `h @ t`.
 
 ## Pseudo-unification
 
