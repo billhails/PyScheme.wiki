@@ -71,9 +71,7 @@ x(bar);
 ```
 The `prototype foo` declares a prototype environment `foo` containing a `map` entry. Rather
 than writing the body of the function `map` we supply its type in the standard [Type Notation](Type-Notation)
-as `(#a -> #b) -> list(#a) -> list(#b)` e.g. a function taking a function that maps an `#a` to a `#b` and
-produces a function that takes a list of `#a` and produces a list of `#b`. Note the hashes which identify type
-variables.
+as `(#a -> #b) -> list(#a) -> list(#b)`. Note the hash sigils which identify type variables.
 
 Another important advantage of prototypes over templates is that only the declared types are checked. The
 extra function `other` in `env bar` does not cause a type error when `bar` is type checked.
