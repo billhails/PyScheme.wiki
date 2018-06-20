@@ -59,6 +59,9 @@ map(1 @ 2 @, [[3], [4], [5]]);
 Because `@` is right-associative the expression `1 @ 2 @` parses as `1 @ (2 @)`, i.e. an
 attempt to cons `1` with a function `list(int) -> list(int)`.
 
+So curried binary operators are an occasional convenience, and you can always provide a wrapper
+function if they won't parse the way you want them to.
+
 Up: [Functions](Functions)
 
 Next: [Over-complete Function Application](Application)
