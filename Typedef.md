@@ -35,7 +35,7 @@ fn colour_to_string {
 Type constructors that take no arguments, like `red`, `green` and `blue` above, behave as constants of
 the given type (`colours` in this case.)
 
-And another, creating a binary tree with an insert function
+Here's yet another example, creating a binary tree with an insert function
 ```
 typedef tree(#t) { branch(tree(#t), #t, tree(#t)) | leaf }
 
