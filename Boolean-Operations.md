@@ -74,6 +74,21 @@ This makes possible things like `result == unknown and back` (see later for `the
 which might be useful in decidability algorithms. If you actually want that more "correct" behaviour
 when comparing booleans with `unknown`, you can replace `a == b` with `not (a xor b)`.
 
+## Comparison Operators
+
+The standard comparison operators are available. They require that the types of their arguments agree,
+and all types can be compared (sometimes somewhat arbitrarily, for example `false < unknown` and
+`unknown < true`.) The operators are:
+
+| op   | name                     |
+|------|--------------------------|
+| `==` | equal to                 |
+| `!=` | not equal to             |
+| `<`  | less than                |
+| `>`  | greater than             |
+| `<=` | less than or equal to    |
+| `>=` | greater than or equal to |
+
 Up: [Home](Home)
 
 Next: [Lists](Lists)
