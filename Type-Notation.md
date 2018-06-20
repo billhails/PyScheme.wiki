@@ -26,3 +26,12 @@ fn add(x) {
 }
 ```
 This language actually supports this, see [Currying](Currying).
+
+## Generics
+
+Type notation also supports type variables, allowing generic or polymorphic types. For example the
+standard function `map` has a type of `(#a -> #b) -> list(#a) -> list(#b)`. Breaking that down,
+`(#a -> #b)`, the first argument to `map`, is a function that takes some unspecified type `#a` and
+produces some other unspecified type `#b`. Given such an argument, `map` will return a function that
+accepts a list of that first type `#a` and produces a list of that second type `#b`. `map` does not
+care what types `#a` and `#b` are.
