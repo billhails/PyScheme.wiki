@@ -34,6 +34,12 @@ if (a < 14) {
 }
 ```
 
+`if` can act as an expression as well as a statement. The following is valid:
+```
+x = if (y > 2) { y } else { z };
+```
+Note the semicolon is required to terminate expressions.
+
 Up: [Home](Home)
 
 Next: [Definition](Definition)
