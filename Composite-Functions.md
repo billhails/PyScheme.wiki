@@ -112,7 +112,7 @@ fn member { // is x a member of a list
 
 A trivial addition to the language, the construct
 ```
-switch(x, y) {
+switch(x) {
   (10) { foo() }
   (11) { bar() }
 }
