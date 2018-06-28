@@ -33,8 +33,8 @@ from the tests:
     fn qsort {
         ([]) { [] }
         (pivot @ rest) {
-            define lesser = filter(pivot >=, rest)
-            define greater = filter(pivot <, rest)
+            lesser = filter(pivot >=, rest)
+            greater = filter(pivot <, rest)
             qsort(lesser) @@ [pivot] @@ qsort(greater)
         }
     }
