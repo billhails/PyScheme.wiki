@@ -108,6 +108,25 @@ fn member { // is x a member of a list
 }
 ```
 
+## Case Statements
+
+A trivial addition to the language, the construct
+```
+switch(x, y) {
+  (10) { foo() }
+  (11) { bar() }
+}
+```
+is rewritten internally to
+```
+fn {
+  (10) { foo() }
+  (11) { bar() }
+}(x);
+```
+by the parser before evaluation. Note that this allows the full expressiveness of composite functions
+in case statements.
+
 > ## Implementation
 
 > This section won't make much sense if you are reading through the wiki for the first time. You can
