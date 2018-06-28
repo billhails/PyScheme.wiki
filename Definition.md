@@ -11,6 +11,13 @@ define y = 12; // ok
 }
 y; // 12
 ```
+
+As a convenience, the keyword `define` may be omitted, and so:
+```
+y = 12;
+```
+is rewritten internally to the `define` form by the parser.
+
 The language does not permit variable assignment.
 
 Up: [Home](Home)
