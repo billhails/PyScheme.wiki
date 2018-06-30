@@ -40,12 +40,15 @@ Here's yet another example, creating a binary tree with an insert function
 typedef tree(#t) { branch(tree(#t), #t, tree(#t)) | leaf }
 
 fn insert {
-    (v, leaf) { branch(leaf, v, leaf) }
-    (v, x = branch(left, u, right)) {
+    (v, leaf) {
+        branch(leaf, v, leaf)
+    }
+    (v, x = branch(left, v, right)) {
+        x
+    }
+    (v, branch(left, u, right)) {
         if (v < u) {
             branch(insert(v, left), u, right)
-        } else if (v == u) {
-            x
         } else {
             branch(left, u, insert(v, right))
         }
@@ -90,7 +93,7 @@ Allows us to create lists like:
 ```
 define mix = [ type_a(1), type_a(2), type_b("hello"), type_b("goodbye") ];
 ```
-After this, the type of `mix` is `list(either(int, list(char)))`. you could for example `map`
+After this, the type of `mix` is `list(either(int, string))`. you could for example `map`
 over this list with a function like:
 ```
 fn len_or_val {
