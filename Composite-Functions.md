@@ -145,7 +145,7 @@ possibility for a limited form of logic programming.
 
 > This means that while composite functions
 can be curried, they can not be curried at the top level of the read eval print loop, because that would
-require backtracking beyond the current expression. `TL;DR:` wrap your currying and use of curried composite
+require backtracking beyond the current expression. `TL;DR`: wrap your currying and use of curried composite
 functions in a nest (between `{` and `}`.)
 
 Up: [Functions](Functions)
