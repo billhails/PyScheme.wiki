@@ -1,12 +1,12 @@
 Another unusual feature that I'm playing with, the keyword `env` introduces and returns an environment as a
 value. For example:
 ```
-define a = env {
-    define square(x) {
+a = env {
+    fn square(x) {
         x * x
     }
-    define b = env {
-        define cube(x) {
+    b = env {
+        fn cube(x) {
             x * x * x
         }
     }
@@ -22,7 +22,7 @@ a.b.cube(2); // 8
 Like `fn`, `env` can take an optional name as argument, so:
 ```
 env a {
-    define x = 4
+    x = 4
 }
 ```
 defines `a` as the environment.
@@ -54,9 +54,9 @@ at least the components of the environment are limited to simple symbols.
 
 Another example:
 ```
-define a = env {
-    define b = env {
-        define cube(x) {
+a = env {
+    b = env {
+        fn cube(x) {
             x * x * x
         }
     }
