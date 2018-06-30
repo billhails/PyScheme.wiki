@@ -34,6 +34,8 @@ define utils = env extends globalenv {
     }
 };
 define sorting = utils.sort;
+
+sorting.qsort([2, 1, 3, 5, 4]);
 ```
 Things get a bit more complicated when there are multiple imports. In fact all of the `import` statements
 are hoisted to the start of the current statement block and merged, so
