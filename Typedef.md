@@ -70,6 +70,8 @@ As a final, more complete example,
 is copied from a running test,
 shows a lambda interpreter for a very small language written in F♮ making use of typedef.
 
+<script src="https://gist.github.com/billhails/a60523cfb0eac708bf90c9b65a74d21a.js"></script>
+
 ## Predefined Types
 
 The basic built-in types `int`, `char`, `bool`, `nothing` and `list(t)` are available when you
