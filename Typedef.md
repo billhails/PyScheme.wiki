@@ -7,7 +7,7 @@ values of that type.`#t` is a *type variable* and stands for any type during the
 
 Given the above, you can create a `lst` of integers like this:
 ```
-pair(1, pair(2, pair(3 null)))
+pair(1, pair(2, pair(3, null)))
 ```
 
 Much like constants, type constructors can be used in the formal arguments to composite functions, where they
