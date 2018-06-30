@@ -33,7 +33,7 @@ define utils = env extends globalenv {
         // contents of ./utils/sort.fn
     }
 };
-define sort = utils.sort;
+define sorting = utils.sort;
 ```
 Things get a bit more complicated when there are multiple imports. In fact all of the `import` statements
 are hoisted to the start of the current statement block and merged, so
