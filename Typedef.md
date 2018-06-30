@@ -19,8 +19,8 @@ fn lst_map {
     (f, pair(h, t)) { pair(f(h), lst_map(f, t)) }
 }
 ```
-Note the type of `lst_map` is polymorphic: `(a -> b) -> lst(a) -> lst(b)`, it doesn't care about
-the actual types of `a` and `b` (see [Type Notation](Type-Notation) for a discussion of `->`).
+Note the type of `lst_map` is polymorphic: `(#a -> #b) -> lst(#a) -> lst(#b)`, it doesn't care about
+the actual types of `#a` and `#b` (see [Type Notation](Type-Notation) for a discussion of `->`).
 
 Here's another example, using typedef to create an enumeration:
 ```
@@ -62,8 +62,8 @@ is
 branch(branch(branch(leaf, 1, leaf), 2, branch(leaf, 3, leaf)), 4, leaf)
 ```
 
-Again the type of insert is polymorphic: `t -> tree(t) -> tree(t)`, e.g. it doesn't care what type
-`t` is, as long as it's consistent and supports the `<` operator.
+Again the type of insert is polymorphic: `#t -> tree(#t) -> tree(#t)`, e.g. it doesn't care what type
+`#t` is, as long as it's consistent and supports the `<` operator.
 
 As a final, more complete example,
 [this gist](https://gist.github.com/billhails/a60523cfb0eac708bf90c9b65a74d21a) which
