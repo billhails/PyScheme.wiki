@@ -17,6 +17,7 @@ fn map {
 #### Points to Note
 * The function is defined with a name, but the alternative arguments and function bodies are in
 separate clauses within the composite function, like a case statement.
+* The alternative arguments must agree in number and type.
 * Formal arguments can be symbols, constants, or structures such as lists.
   * When the formal argument is a constant like `0`, the actual argument must equal the formal argument.
   * When the formal argument is a symbol like `f`, it is bound to its actual argument in the normal way.
