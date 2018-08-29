@@ -74,12 +74,11 @@ risking a "symbol already defined" error.
 For example here's an implementation of len over a list:
 ```
 fn len {
-    ([], _) { 0 }
-    (_ @ t, _) { 1 + len(t) }
+    ([]) { 0 }
+    (_ @ t) { 1 + len(t) }
 }
 ```
-This `len` takes a second argument, which it completely ignores, as well as ignoring the value in the
-head of the list.
+This `len` ignores the value in the head of the list.
 
 The structure in a formal argument to a composite function can be given an alias with `=`. This is only 
 necessary if you want to both access the components and treat the structure as a whole (to avoid copying it.)
