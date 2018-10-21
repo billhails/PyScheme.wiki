@@ -18,10 +18,10 @@ fn one_of {
 {
     define x = one_of([1, 2, 3, 4, 5]);
     require(x == 4);
-    x;
+    x; // 4
 }
 ```
-Returns `4`. The function
+The function
 `one_of` is defined to first return the head of its argument list, then if backtracked to it recurses on
 the tail of the list.
 
