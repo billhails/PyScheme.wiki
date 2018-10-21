@@ -12,9 +12,8 @@ fn mul(x, y) {
     x * y
 }
 
-map(mul(2), [1, 2, 3, 4]);
+map(mul(2), [1, 2, 3, 4]); // [2, 4, 6, 8]
 ```
-is `[2, 4, 6, 8]`.
 
 Note that `mul` is defined with two arguments but called with only one, resulting
 an a closure that accepts the second argument and performs the computation.
@@ -35,7 +34,7 @@ map(3 * 2 *, [1, 2, 3, 4]);
 ```
 is just a shorthand for:
 ```
-map(fn (x) { 3 * 2 * x }, [1, 2, 3, 4]);
+map(fn (_x) { 3 * 2 * _x }, [1, 2, 3, 4]);
 ```
 
 Because this is done at a syntactic level, there are some oddities. For example this works
