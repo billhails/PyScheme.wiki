@@ -5,9 +5,8 @@ fn (x) { x * x };
 
 Anonymous functions can be passed as variables, or immediately invoked as here:
 ```
-fn (x) { x * x } (5);
+fn (x) { x * x } (5); // 25
 ```
-is `25`.
 
 You can of course name your functions with `define`:
 ```
