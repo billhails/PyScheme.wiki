@@ -2,9 +2,8 @@ Lists are immutable. All the list operators make and return copies if necessary.
 
 A list is written between `[` and `]` with commas as separators. For example:
 ```
-[5 + 5, 12];
+[5 + 5, 12]; // [10, 12]
 ```
-is `[10, 12]`.
 
 The empty list is written `[]` and pronounced "null".
 
@@ -24,30 +23,27 @@ is a type error: `bool != int`. See [Typedef](Typedef) for ways to create lists 
 #### `@@` (append)
 Creates a new list by making a copy of the lhs with the rhs appended:
 ```
-[12, 13] @@ [14, 15];
+[12, 13] @@ [14, 15]; // [12, 13, 14, 15]
 ```
-is `[12, 13, 14, 15]`.
 
 #### `length`
 Returns the length of a list:
 ```
-length([10, 11]);
+length([10, 11]); // 2
 ```
-is `2`. Because lists are immutable they store their own length and `length` operates in **O(1)** time.
+Because lists are immutable they store their own length and `length` operates in **O(1)** time.
 
 #### `head`
 Returns the first element of the list:
 ```
-head([1, 2, 3]);
+head([1, 2, 3]); // 1
 ```
-is `1`.
 
 #### `tail`
 Returns all but the first element of the list:
 ```
-tail([1, 2, 3]);
+tail([1, 2, 3]); // [2, 3]
 ```
-is `[2, 3]`.
 
 Up: [Home](Home)
 
