@@ -6,9 +6,8 @@ fn adder(x) {
     fn (y) { x + y }
 }
 
-adder(2, 3);
+adder(2, 3); // 5
 ```
-is `5`.
 
 This would be totally crazy without a separate type checker which deduces the type of `adder` to be
 `int -> int -> int` before allowing this (see [Type Notation](Type-Notation) for a discussion of `->`).
