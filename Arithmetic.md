@@ -6,9 +6,8 @@ individually in a loop, it needs a semicolon in this top level expression to sig
 expression. For example:
 ```
 2 + 2
-+ 2;
++ 2; // 6
 ```
-is `6`.
 
 Standard operators are
 * `+` addition
