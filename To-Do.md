@@ -14,4 +14,15 @@ fn integersFrom(n) {
 This is a bit of a stretch, but it is at least possible to write a bytecode generator in Python that could
 output something runnable by a separate bytecode interpreter. see my [blog](http://www.billhails.net/an-abstract-machine/) for more ideas.
 
+# Type Aliases
+
+Just as `string` is a built-in alias for `list(char)` we should be able to declare our own. The syntax would be
+something like:
+
+```
+alias string list(char);
+```
+
+and we could loose the built-in `string` alias in favour of a library definition.
+
 Up: [Home](Home)
