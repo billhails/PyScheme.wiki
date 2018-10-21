@@ -51,10 +51,9 @@ from the tests:
         }
     }
     
-    qsort(unsorted);
+    qsort(unsorted); // ["everywhere", "goodbye", "hello", "here", "there"]
 }
 ```
-results in `["everywhere", "goodbye", "hello", "here", "there"]`.
 
 The original functional algorithm for quicksort was pilfered from
 [here](https://www.objc.io/blog/2014/10/20/functional-snippet-3-functional-quicksort/). I believe
