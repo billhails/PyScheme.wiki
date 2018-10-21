@@ -37,19 +37,19 @@ define sorting = utils.sort;
 
 sorting.qsort([2, 1, 3, 5, 4]);
 ```
-Things get a bit more complicated when there are multiple imports. In fact all of the `import` statements
+Things get a bit more complicated when there are multiple imports. In fact all of the `load` statements
 are hoisted to the start of the current statement block and merged, so
 ```
-import utils.sort;
+load utils.sort;
 
 fn foo(x) { x }
 
-import utils.lists as lists;
+load utils.lists as lists;
 ```
 is first rewritten to
 ```
-import utils.sort;
-import utils.lists as lists;
+load utils.sort;
+load utils.lists as lists;
 
 fn foo(x) { x }
 ```
