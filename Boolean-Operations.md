@@ -62,8 +62,8 @@ One surprise, booleans can have a third value: `unknown`. Truth tables for the b
 | `unknown` | `unknown` |
 | `false` | `true` |
 
-Of special interest is that certain operations involving `unknown` do not result in `unknown`, for example
-`false and unknown` is `false`, as `false` and anything will always be `false`.
+Of special interest is that certain operations involving `unknown` do not result in `unknown`. Specifically
+`false and unknown` is `false`, as `false` and anything will always be `false`; likewise `true or unknown` is `true`.
 
 `unknown` cannot result from any boolean operation on known truth values and (so far) no comparison operators
 result in `unknown`, so unless you explicitly introduce the value you do not need to know about it.
