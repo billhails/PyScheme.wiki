@@ -80,8 +80,8 @@ but it is ever so slightly more efficient (one less level of indirection.)
 Here's a rather perverse example of it in action:
 ```
 env a {
-    fn pair(lst) { // shadows the global pair fn
-        globalenv.pair(lst) // calls the global pair fn
+    fn pair(ele, lst) { // shadows the global pair fn
+        globalenv.pair(ele, lst) // calls the global pair fn
     }
 }
 
