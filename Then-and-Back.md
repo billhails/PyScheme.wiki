@@ -29,6 +29,33 @@ The unnamed body then defines `x` to be `one_of` the numbers 1, 2, 3, 4 or 5, th
 x be 4 (which repeatedly backtracks into `one_of` until `one_of` returns 4) then the `require`
 succeeds and the expression produces `x` which is now 4.
 
+Here's a more involved example, generating pythagorean triples where x squared plus y squared equals z squared.
+
+```
+fn square(x) { x * x }
+
+fn integers_from(n) {
+   n then integers_from(n + 1)
+}
+
+fn integers_between(lower, upper) {
+    require(lower <= upper);
+    lower then integers_between(lower + 1, upper);
+}
+
+fn pythagorean_triples() {
+    z = integers_from(1);
+    x = integers_between(1, z);
+    y = integers_between(y, z);
+    require(square(x) + square(y) == square(z));
+    [x, y, z];
+}
+```
+
+The first call to `pythagorean_triples` returns the list `[3, 4, 5]`, but if repeatedly backtracked through
+will continue to produce all pythagorean triples. Note that `then` does not evaluate its rhs until it is
+backtracked through, so `integers_from` is not a runaway recursion.
+
 One other detail, in order to truly implement backtracking, if a `define` is backtracked through, the
 definition is undone.
 
