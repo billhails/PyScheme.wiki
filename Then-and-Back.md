@@ -47,7 +47,7 @@ fn integers_between(lower, upper) {
 fn pythagorean_triples() {
     z = integers_from(1);
     x = integers_between(1, z);
-    y = integers_between(y, z);
+    y = integers_between(x, z);
     require(square(x) + square(y) == square(z));
     [x, y, z];
 }
