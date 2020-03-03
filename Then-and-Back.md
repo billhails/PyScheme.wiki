@@ -3,8 +3,9 @@ It has numerous applications, particularly in complex problem-solving where the 
 be searched.
 
 The language supports chronological backtracking with two keywords: `then` and `back`. `then` behaves
-syntactically as a binary operator. It evaluates and returns its lhs, but if backtracked to, it evaluates and
-returns its rhs. The keyword `back` causes immediate backtracking. Here's an example from the tests:
+syntactically as a right associative binary operator. It evaluates and returns its lhs, but if backtracked to,
+it evaluates and returns its rhs. The keyword `back` causes immediate backtracking. Here's an example from the
+tests:
 ```
 fn require(condition) {
     condition or back
